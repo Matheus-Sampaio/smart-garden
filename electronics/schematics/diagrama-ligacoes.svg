@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1370" viewBox="0 0 1720 1370" role="img" aria-labelledby="title desc"><title id="title">Smart Garden · diagrama de ligações</title><desc id="desc">Mapa da carrier proposta, alimentação de 5 V, sensores, circuitos, módulo de relés, corte das bombas e iluminação DC independente.</desc><defs>
+<marker id="power" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#ac4d17"/></marker>
+<marker id="analog" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#167356"/></marker>
+<marker id="digital" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#245aaa"/></marker>
+<marker id="safe" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#774ea2"/></marker>
+<marker id="lamp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#935916"/></marker>
+</defs><g font-family="Segoe UI, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1720" height="1370" rx="0" fill="#edf3f3" stroke="#edf3f3" stroke-width="1.5"/>
+<rect x="0" y="0" width="1720" height="129" rx="0" fill="#15303b" stroke="#15303b" stroke-width="1.5"/>
+<text x="46" y="58" font-size="40" font-weight="750" fill="#ffffff">Smart Garden  /  Ligações elétricas</text>
+<text x="48" y="94" font-size="22" font-weight="400" fill="#d1e4e7">Arquitetura V1 · PCB, módulos encaixáveis e cabos externos</text>
+<rect x="1345" y="38" width="324" height="43" rx="9" fill="#34505c" stroke="#58747e" stroke-width="1.5"/>
+<text x="1362" y="66" font-size="20" font-weight="700" fill="#ffffff">PROPOSTA PARA REVISÃO</text>
+<rect x="48" y="150" width="311" height="103" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="63" y="178" font-size="20" font-weight="700" fill="#162c38">Fonte externa existente</text>
+<text x="63" y="203" font-size="17" font-weight="400" fill="#4a6270">5 V DC / 3 A · conferir em carga</text>
+<text x="63" y="225" font-size="17" font-weight="400" fill="#4a6270">+5 V e GND (retorno)</text>
+<rect x="406" y="150" width="366" height="103" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="421" y="178" font-size="20" font-weight="700" fill="#162c38">Distribuição de 5 V</text>
+<text x="421" y="203" font-size="17" font-weight="400" fill="#4a6270">Derivação em bornes protegidos</text>
+<text x="421" y="225" font-size="17" font-weight="400" fill="#4a6270">Retorno comum em ponto controlado</text>
+<path d="M359 199 H406" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<rect x="836" y="150" width="357" height="103" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="851" y="178" font-size="20" font-weight="700" fill="#ac4d17">A · 5 V para a carrier</text>
+<text x="851" y="203" font-size="17" font-weight="400" fill="#4a6270">Ramo da lógica, sensores e relés</text>
+<text x="851" y="225" font-size="17" font-weight="400" fill="#4a6270">Fusível e anti-inversão na carrier</text>
+<rect x="1257" y="150" width="415" height="103" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="1272" y="178" font-size="20" font-weight="700" fill="#ac4d17">B · 5 V para as bombas</text>
+<text x="1272" y="203" font-size="17" font-weight="400" fill="#4a6270">Vai ao fusível e ao corte K0</text>
+<text x="1272" y="225" font-size="17" font-weight="400" fill="#4a6270">O retorno dos motores vai à distribuição</text>
+<path d="M772 181 H836" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<path d="M778 219 V275 H1000" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1018 275 H1462 V253" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<path d="M772 219 H778" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="307" font-size="22" font-weight="700" fill="#162c38">SENSORES EXTERNOS</text>
+<text x="1270" y="307" font-size="22" font-weight="700" fill="#162c38">MÓDULOS E CABOS EXTERNOS</text>
+<rect x="401" y="288" width="806" height="589" rx="18" fill="#e0efe8" stroke="#6b9b83" stroke-width="1.5"/>
+<text x="426" y="329" font-size="27" font-weight="750" fill="#224c3c">PCB PRINCIPAL  /  CARRIER</text>
+<text x="426" y="357" font-size="17" font-weight="400" fill="#4a6270">Soldar conectores e componentes. Encaixar o ESP32 e o ADS1115.</text>
+<rect x="426" y="377" width="754" height="72" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="441" y="405" font-size="20" font-weight="700" fill="#ac4d17">A · Entrada 5 V → fusível → proteção contra inversão</text>
+<text x="441" y="430" font-size="17" font-weight="400" fill="#4a6270">5 V protegido para relés e ESP32. Chaves das sondas exigem 3,3 V estáveis.</text>
+<path d="M1009 253 V377" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<rect x="48" y="472" width="310" height="158" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="63" y="500" font-size="19" font-weight="700" fill="#162c38">Sondas de solo e vazamento</text>
+<text x="63" y="525" font-size="17" font-weight="400" fill="#4a6270">Manjericão → A0 · Orégano → A1</text>
+<text x="63" y="547" font-size="17" font-weight="400" fill="#4a6270">Cebolinha → A2 · Vazamento → A3</text>
+<text x="63" y="569" font-size="17" font-weight="400" fill="#4a6270">Cada cabo: +5 V, GND e sinal</text>
+<text x="63" y="591" font-size="17" font-weight="400" fill="#4a6270">O FD10 recebe 5 V por pulsos</text>
+<rect x="426" y="472" width="219" height="134" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="441" y="500" font-size="19" font-weight="700" fill="#167356">4 filtros de entrada</text>
+<text x="441" y="525" font-size="17" font-weight="400" fill="#4a6270">18 kΩ em série</text>
+<text x="441" y="547" font-size="17" font-weight="400" fill="#4a6270">18 kΩ e 100 nF a GND</text>
+<text x="441" y="569" font-size="17" font-weight="400" fill="#4a6270">Um filtro por sonda</text>
+<rect x="679" y="472" width="203" height="134" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="694" y="500" font-size="19" font-weight="700" fill="#167356">ADS1115 · 3,3 V</text>
+<text x="694" y="525" font-size="17" font-weight="400" fill="#4a6270">Módulo encaixado</text>
+<text x="694" y="547" font-size="17" font-weight="400" fill="#4a6270">A0–A3 recebem</text>
+<text x="694" y="569" font-size="17" font-weight="400" fill="#4a6270">os sinais filtrados</text>
+<rect x="926" y="472" width="254" height="134" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="941" y="500" font-size="20" font-weight="700" fill="#245aaa">ESP32-S3 DevKit</text>
+<text x="941" y="525" font-size="17" font-weight="400" fill="#4a6270">Módulo encaixado</text>
+<text x="941" y="547" font-size="17" font-weight="400" fill="#4a6270">GPIO8 / 9 · SDA / SCL</text>
+<text x="941" y="569" font-size="17" font-weight="400" fill="#4a6270">USB para gravar firmware</text>
+<path d="M358 530 H426" fill="none" stroke="#167356" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#analog)"/>
+<path d="M645 530 H679" fill="none" stroke="#167356" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#analog)"/>
+<path d="M882 530 H926" fill="none" stroke="#245aaa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#digital)"/>
+<rect x="48" y="658" width="310" height="134" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="63" y="686" font-size="20" font-weight="700" fill="#162c38">Temperatura e luz</text>
+<text x="63" y="711" font-size="17" font-weight="400" fill="#4a6270">AHT10 → GPIO4 / 5 (I²C próprio)</text>
+<text x="63" y="733" font-size="17" font-weight="400" fill="#4a6270">BH1750 → GPIO8 / 9 (I²C principal)</text>
+<text x="63" y="755" font-size="17" font-weight="400" fill="#4a6270">Cabos: 3,3 V, GND, SDA e SCL</text>
+<text x="63" y="777" font-size="17" font-weight="400" fill="#4a6270">Conferir tensão nos módulos</text>
+<rect x="426" y="648" width="390" height="79" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="441" y="676" font-size="20" font-weight="700" fill="#245aaa">I²C e relógio</text>
+<text x="441" y="701" font-size="17" font-weight="400" fill="#4a6270">RTC DS3231 no I²C principal · 3,3 V</text>
+<path d="M358 693 H426" fill="none" stroke="#245aaa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#digital)"/>
+<path d="M816 689 H846 V625 H964 V606" fill="none" stroke="#245aaa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#digital)"/>
+<rect x="926" y="648" width="254" height="79" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="941" y="676" font-size="20" font-weight="700" fill="#245aaa">4 drivers BC337</text>
+<text x="941" y="701" font-size="17" font-weight="400" fill="#4a6270">GPIO10–13 → entradas 1–4</text>
+<rect x="1270" y="456" width="402" height="150" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="1285" y="484" font-size="20" font-weight="700" fill="#162c38">Onde entram os fios dos relés</text>
+<text x="1285" y="512" font-size="17" font-weight="400" fill="#4a6270">IN1–IN4 ficam no lado de comando.</text>
+<text x="1285" y="534" font-size="17" font-weight="400" fill="#4a6270">COM e NO são os bornes de potência.</text>
+<text x="1285" y="556" font-size="17" font-weight="400" fill="#4a6270">Cada bomba usa o NO do seu próprio relé.</text>
+<text x="1285" y="578" font-size="17" font-weight="400" fill="#4a6270">Confira as inscrições no módulo existente.</text>
+<path d="M1054 606 V648" fill="none" stroke="#245aaa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#digital)"/>
+<rect x="1270" y="640" width="402" height="100" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="1285" y="668" font-size="19" font-weight="700" fill="#245aaa">Módulo de quatro relés existente</text>
+<text x="1285" y="693" font-size="17" font-weight="400" fill="#4a6270">Cabo de comando: 5 V, GND, IN1–IN4</text>
+<text x="1285" y="715" font-size="17" font-weight="400" fill="#4a6270">Confirmar entradas ativas em nível baixo</text>
+<path d="M1180 687 H1270" fill="none" stroke="#245aaa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#digital)"/>
+<rect x="48" y="808" width="310" height="61" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="63" y="836" font-size="19" font-weight="700" fill="#162c38">Boias dos dois reservatórios</text>
+<text x="63" y="861" font-size="17" font-weight="400" fill="#4a6270">Cada boia liga seu sinal ao GND</text>
+<rect x="426" y="759" width="754" height="99" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="441" y="787" font-size="20" font-weight="700" fill="#774ea2">Interface de segurança das bombas</text>
+<text x="441" y="812" font-size="17" font-weight="400" fill="#4a6270">Boias → entradas filtradas do ESP32 e permissão do corte externo</text>
+<text x="441" y="834" font-size="17" font-weight="400" fill="#4a6270">Para K0: 3,3 V de referência, GND, boias, pedido de dose e dois retornos</text>
+<path d="M358 837 H426" fill="none" stroke="#774ea2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#safe)"/>
+<rect x="1270" y="761" width="402" height="100" rx="10" fill="#ffffff" stroke="#774ea2" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1285" y="789" font-size="20" font-weight="700" fill="#774ea2">Corte externo K0 · em projeto</text>
+<text x="1285" y="814" font-size="17" font-weight="400" fill="#4a6270">Interrompe o +5 V comum às bombas</text>
+<text x="1285" y="836" font-size="17" font-weight="400" fill="#4a6270">Boias, temporizador e retorno ao ESP32</text>
+<path d="M1180 808 H1270" fill="none" stroke="#774ea2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#safe)"/>
+<rect x="48" y="911" width="1624" height="211" rx="14" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="70" y="949" font-size="26" font-weight="750" fill="#162c38">BOMBAS  /  Cabos de potência no lado externo</text>
+<text x="70" y="975" font-size="17" font-weight="400" fill="#4a6270">Cada relé fecha COM com NO para ligar sua bomba. NC fica livre.</text>
+<rect x="70" y="994" width="168" height="62" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="85" y="1022" font-size="18" font-weight="700" fill="#ac4d17">B · +5 V</text>
+<text x="85" y="1047" font-size="17" font-weight="400" fill="#4a6270">Ramo externo</text>
+<rect x="277" y="994" width="220" height="62" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="292" y="1022" font-size="18" font-weight="700" fill="#ac4d17">Fusível do ramo</text>
+<text x="292" y="1047" font-size="17" font-weight="400" fill="#4a6270">Dimensionar em bancada</text>
+<rect x="538" y="994" width="211" height="62" rx="10" fill="#ffffff" stroke="#774ea2" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="553" y="1022" font-size="18" font-weight="700" fill="#774ea2">Contato NO de K0</text>
+<text x="553" y="1047" font-size="17" font-weight="400" fill="#4a6270">Corte comum</text>
+<rect x="792" y="994" width="378" height="62" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="807" y="1022" font-size="18" font-weight="700" fill="#ac4d17">COM → NO dos relés 1, 2 e 3</text>
+<text x="807" y="1047" font-size="17" font-weight="400" fill="#4a6270">Uma saída por bomba · proteção por ramo</text>
+<rect x="1210" y="994" width="439" height="62" rx="10" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="1225" y="1022" font-size="18" font-weight="700" fill="#ac4d17">+ das três bombas JT100</text>
+<text x="1225" y="1047" font-size="17" font-weight="400" fill="#4a6270">1 manjericão · 2 orégano · 3 cebolinha</text>
+<path d="M238 1024 H277" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<path d="M497 1024 H538" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<path d="M749 1024 H792" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<path d="M1170 1024 H1210" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#power)"/>
+<text x="70" y="1096" font-size="17" font-weight="400" fill="#4a6270">− de cada bomba → GND da distribuição. Supressão junto a cada bomba conforme a tecnologia do motor e o ensaio de partida.</text>
+<rect x="48" y="1141" width="1624" height="132" rx="14" fill="#ffffff" stroke="#c8d7d9" stroke-width="1.5"/>
+<text x="70" y="1179" font-size="26" font-weight="750" fill="#162c38">ILUMINAÇÃO  /  Fonte DC própria</text>
+<text x="70" y="1214" font-size="21" font-weight="600" fill="#935916">Fonte compatível  →  driver ou estágio de potência DC  →  barra LED</text>
+<text x="70" y="1243" font-size="17" font-weight="400" fill="#4a6270">Canal 4 → entrada de comando do driver, se compatível. O retorno da luminária vai à fonte dela.</text>
+<text x="48" y="1312" font-size="18" font-weight="750" fill="#162c38">LEGENDA</text>
+<path d="M165 1306 h32" fill="none" stroke="#ac4d17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="209" y="1312" font-size="17" font-weight="400" fill="#4a6270">alimentação</text>
+<path d="M397 1306 h32" fill="none" stroke="#167356" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="441" y="1312" font-size="17" font-weight="400" fill="#4a6270">sinal das sondas</text>
+<path d="M629 1306 h32" fill="none" stroke="#245aaa" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="673" y="1312" font-size="17" font-weight="400" fill="#4a6270">dados e comando</text>
+<path d="M861 1306 h32" fill="none" stroke="#774ea2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="905" y="1312" font-size="17" font-weight="400" fill="#4a6270">segurança</text>
+<text x="48" y="1344" font-size="17" font-weight="400" fill="#4a6270">Diagrama funcional de montagem. Conferir a ordem física dos pinos, módulos e conectores antes de soldar ou energizar.</text>
+</g></svg>

@@ -1,0 +1,39 @@
+{
+  "status": "proposta para DevKitC-1 v1.1",
+  "gpio": [
+    {"signal":"I2C_MAIN_SDA","gpio":8,"header":"J1","pin":12},
+    {"signal":"I2C_MAIN_SCL","gpio":9,"header":"J1","pin":15},
+    {"signal":"I2C_AHT_SDA","gpio":4,"header":"J1","pin":4},
+    {"signal":"I2C_AHT_SCL","gpio":5,"header":"J1","pin":5},
+    {"signal":"RELAY_BASIL","gpio":10,"header":"J1","pin":16},
+    {"signal":"RELAY_OREGANO","gpio":11,"header":"J1","pin":17},
+    {"signal":"RELAY_SCALLION","gpio":12,"header":"J1","pin":18},
+    {"signal":"LED_CMD","gpio":13,"header":"J1","pin":19},
+    {"signal":"CLEAN_OK","gpio":14,"header":"J1","pin":20},
+    {"signal":"DRAIN_OK","gpio":15,"header":"J1","pin":8},
+    {"signal":"LEAK_PWR","gpio":16,"header":"J1","pin":9},
+    {"signal":"DOSE_GATE_REQ","gpio":17,"header":"J1","pin":10},
+    {"signal":"PUMP_GATE_FB","gpio":18,"header":"J1","pin":11},
+    {"signal":"CHANNEL_DIAG","gpio":21,"header":"J3","pin":18,"note":"Interface de diagnóstico a fechar na Fase 2"}
+  ],
+  "power": {"5V":"J1.21","3V3":"J1.1","GND":"J1.22"},
+  "i2c": [
+    {"device":"BH1750FVI","bus":"main","address":"0x23","alternative":"0x5C"},
+    {"device":"AHT10","bus":"aht","address":"0x38"},
+    {"device":"ADS1115","bus":"main","address":"0x48"},
+    {"device":"DS3231","bus":"main","address":"0x68"}
+  ],
+  "analog": [
+    {"input":0,"sensor":"CS12-PRO manjericão"},
+    {"input":1,"sensor":"CS12-PRO orégano"},
+    {"input":2,"sensor":"CS12-PRO cebolinha"},
+    {"input":3,"sensor":"FD10/HW-038"}
+  ],
+  "relays": [
+    {"channel":1,"signal":"RELAY_BASIL","load":"Bomba manjericão"},
+    {"channel":2,"signal":"RELAY_OREGANO","load":"Bomba orégano"},
+    {"channel":3,"signal":"RELAY_SCALLION","load":"Bomba cebolinha"},
+    {"channel":4,"signal":"LED_CMD","load":"Comando DC da luminária","conditional":true}
+  ],
+  "analogDesign":{"rTopOhm":18000,"rBottomOhm":18000,"tolerance":0.01,"stressInputV":5.5,"planningMinRailV":3.1,"cFarads":1e-7,"rangeV":4.096}
+}

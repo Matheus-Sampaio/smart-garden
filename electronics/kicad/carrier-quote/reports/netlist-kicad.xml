@@ -1,0 +1,3701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>smart-garden-carrier-q01.kicad_sch</source>
+    <date>2026-12-01T16:32:19</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Smart Garden · carrier para cotação</title>
+        <company/>
+        <rev>Q01</rev>
+        <date>2026-12-01</date>
+        <source>smart-garden-carrier-q01.kicad_sch</source>
+        <comment number="1" value="Circuito preliminar e interfaces. Liberação depende de bancada, ERC, footprints e DRC."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>470u / 16 V</value>
+      <footprint>Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>943660e6-2e3b-d72f-1907-39a6104b6691</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0ab2e2d1-a7b4-9bed-5802-3c4885d7a5f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96cf68e4-6f02-702b-a7ba-1c6ecdeb8df2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>663c07fb-1503-460e-2167-cf30f0a211f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C5" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>847e27d3-ac3d-d0d3-14df-d6a1d3c631bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C6" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7427e799-a4ff-9d95-e7f2-937acaddbd1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>1u</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C7" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b880f02-f9e5-4859-0a19-400f146b248d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C8" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fe6a642d-7308-ba63-8faa-661a9e76b3e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C9" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20fd8c90-f828-e472-8c68-eab14d4bc9eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C10" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a56b9e2f-25fe-1e09-e33e-388bb0a22cd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C11" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd743879-20f7-7436-8daf-b258c9d0dc95</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C12" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39b954cc-c858-2ed9-9c68-a0fa57bf2a22</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C13" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b55e237-77fe-98ae-30d6-b5c213cdeb1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C14" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c76f6db8-a082-6343-d721-27d0f2b99b21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="C15" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7d701f1-f551-83ec-c318-644c907be7da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>BAT54S DNP</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="D1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ceaa4fe-6631-8afc-07c0-ef8754323b01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>BAT54S DNP</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="D2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e77661d-bddc-9317-0a78-40077a188bf1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>BAT54S DNP</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="D3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97b6d0d8-e7a4-b820-a034-1402998886f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>BAT54S DNP</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="D4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88bbc719-c2d1-0d72-690c-bc6512f8e427</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>1 A / 1206 candidato</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="F1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df024853-40de-e87c-a01a-1ed41d62a671</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Entrada 5 V lógica</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c40092b5-906d-b434-a982-832bdb72f6f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>DevKit J1 · 22 pinos</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdb77853-4ae5-fdf7-07d9-5fad245e51c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>DevKit J3 · 22 pinos</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>013cebff-d727-387a-7847-2dd1119827eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>BH1750 · I2C principal</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76c9a229-6822-62ed-d928-cbd89ae6065e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>DS3231 · I2C principal</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J5" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>289b2191-ec7a-4990-7120-8284f17984e7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>AHT10 · I2C exclusivo</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J6" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80d0e187-c281-046f-893c-1f453f23bc67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Módulo ADS1115 · HDR 10 posições</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J7" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b8568b4-f694-8432-f56d-1eb09e13f25e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>BASIL</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J8" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c36f6934-a470-8946-accc-7358a51d0142</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>OREGANO</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J9" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69d2373e-0559-43b5-b03c-7656a59a1c62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>SCALLION</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J10" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35977f9d-f2f2-9570-5726-fcc0ea5c1871</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>LEAK</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J11" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73fe3a9e-168e-4168-cf00-fe52d95f5553</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J12">
+      <value>Relés · entrada active LOW</value>
+      <footprint>Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J12" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb354513-5302-2d88-20db-f8da4c891fd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J13">
+      <value>Boia limpa · fecha OK</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J13" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bfb8c1a0-668e-cfae-81e1-542be7e52dfc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J14">
+      <value>Boia dreno · fecha OK</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J14" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4126a25d-93e3-bf06-7e2e-f8c1bb3ac755</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J15">
+      <value>Módulo externo K0 · sinais 3V3</value>
+      <footprint>Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="J15" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c18f681-cea4-01b7-3b06-ce0957c8982e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="JP1">
+      <value>Remover para programação USB</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="JP1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3c97342f-be12-3028-7300-b3ee06e0e43a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO4405E</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="Q1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>951e2a5d-5cb5-fd4c-b0be-1f54bb6154a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>BC337 · 1C/2B/3E</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="Q2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a0c443bb-f67e-62ee-df7e-a05f5951cb7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>BC337 · 1C/2B/3E</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="Q3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>302856fe-7828-d81b-cdf1-27b70292bcb0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>BC337 · 1C/2B/3E</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="Q4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f80bb727-7288-6f4d-4ab6-b455c7d956f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>BC337 · 1C/2B/3E</value>
+      <footprint>Package_TO_SOT_THT:TO-92_Inline</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="Q5" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dc60aba-79df-f11a-f3e6-89e4fad7ddaf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>707bde16-056f-0078-1110-4c0bf0a51f80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>db0d153c-3e80-d40e-1df9-c53eb096ffee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11b1c7cb-5c97-4761-d7c8-433a69b99fab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed9ac2f3-9de0-bf29-b767-02dae7bc484c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R5" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>684c50b4-cd96-a9fc-7792-594629446ccf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R6" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81dce8ca-0e44-3893-1a3b-74e07846900a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R7" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>996ef83e-013c-edb9-9751-9eef6dcd8cd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>4.7k DNP</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R8" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f58a4739-2a22-f4a1-702e-f15858edb098</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4.7k DNP</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R9" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bfc366ff-c0d9-f18b-a74c-f67dfff1ba5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>4.7k DNP</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R10" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>113ff63a-7db2-acfe-3693-8976d1b153ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>4.7k DNP</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R11" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72ae7fe4-e154-a797-75cd-8a60d0fa9ddb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R12" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec85d875-60f8-ddb0-ecb6-365d07b3081f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R13" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ec39796-cab7-02aa-7f8e-6f4e64359125</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R14" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b233b6d2-6002-a63d-8db8-8216652c32e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R15" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37290043-a633-0118-a2b5-679b216c6c7f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R16" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b28a30f-ac3a-0644-40b3-8826e255758e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R17" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>800fc527-ca75-621e-5c93-a3b2bf39db54</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R18" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>873bf584-dfec-6f3a-74ac-37f45d8e8568</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>18k 1%</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R19" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fad0a656-7761-9b94-7b56-1b378dd93c1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R20" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcc0ec7e-0f3f-1822-ac09-2342da93ec63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R21" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdf2025d-a455-a8fd-7779-aaf9ef12fbbb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R22" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76300f17-e9d9-2a66-35fd-6d9ce4477bd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R23" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a02648a-c0fc-4654-9940-5b96f5e1f4d3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R24" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2584a47-a6c8-5ecd-a066-408494930559</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R25" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e4385e5-6eac-2ec7-d0b3-2ca8a7f02b64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R26" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f41689c-0b27-907c-eb23-b61b4d7e8cad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R27" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>868fe04d-afce-283a-4df0-00a23003f287</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R28" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>633764f8-6ce0-b604-4045-cf0f02e72e8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R29" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdb96f01-4861-6403-d564-ab0b8cf1ee86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R30" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4c927c9-e0c1-290b-ea87-a51979c24dae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R31" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e766f862-c531-c5dc-9a7f-a9e15128610d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R32" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ba35420-124f-e7a7-4791-aaf7a0d08a02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="R33" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63528a08-3fef-8e9f-b460-32c2a4f9c471</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>5V_PROT</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3fc99eae-c43a-999f-0197-b5ef380a0c2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>3V3</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>520a787f-933a-0cba-b59e-f880557421ee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d10eecd-23ea-db4d-0dc3-620462f49e15</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>ANALOG_PG</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5dcbd8ee-a6e4-ee08-601d-c539e649e632</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>ADC0</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP5" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c9890c4c-bcb2-54ce-3bf9-de2335e6e695</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>ADC1</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP6" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f834283-6f6d-cbdb-ce22-30c4116a84ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>ADC2</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP7" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c45af15-98ab-f2cb-8bc8-3c7b20f0bd17</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>ADC3</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP8" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d113e42-bbb8-0e3b-b250-e5501634432d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>K0_REQ_OUT</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP9" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50401e9e-30b5-b012-9d60-57bc8a684d9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>PUMP_GATE_FB_N</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <fields>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="TP10" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a571494c-e085-1ba1-7c7d-baf29551fb8e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>TPS3808G33DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="U1" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a462871-015a-ed05-2d6d-f271307af8b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="1"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS22918DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="U2" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2cfda9db-f5fa-f20f-7f12-0990bbbd4fab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>SN74LVC1G08DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="U3" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26c51d46-9ab2-1e41-9fdf-d76621fc928a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS22918DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SG" part="U4" description=""/>
+      <property name="Sheetname" value="smart-garden-carrier-q01"/>
+      <property name="Sheetfile" value="smart-garden-carrier-q01.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90d4e36e-f8bc-fcb6-e824-1a6f1f87ad4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="SG" part="C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">470u / 16 V</field>
+        <field name="Footprint">Capacitor_THT:CP_Radial_D8.0mm_P3.50mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C10">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C11">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C12">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C13">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C14">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C15">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C4">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1u</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C5">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C6">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C7">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1u</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C8">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="C9">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="D1">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAT54S DNP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="K2" type="passive"/>
+        <pin num="3" name="K1/A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="D2">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAT54S DNP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="K2" type="passive"/>
+        <pin num="3" name="K1/A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="D3">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAT54S DNP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="K2" type="passive"/>
+        <pin num="3" name="K1/A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="D4">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAT54S DNP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="K2" type="passive"/>
+        <pin num="3" name="K1/A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">1 A / 1206 candidato</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Entrada 5 V lógica</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V_IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J10">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">SCALLION</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V_SOIL" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SOIL3_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J11">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">LEAK</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V_LEAK" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="LEAK_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J12">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Relés · entrada active LOW</field>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V_PROT" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="RELAY1_N" type="passive"/>
+        <pin num="4" name="RELAY2_N" type="passive"/>
+        <pin num="5" name="RELAY3_N" type="passive"/>
+        <pin num="6" name="RELAY4_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J13">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Boia limpa · fecha OK</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CLEAN_SW_N" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J14">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Boia dreno · fecha OK</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="DRAIN_SW_N" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J15">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Módulo externo K0 · sinais 3V3</field>
+        <field name="Footprint">Connector_JST:JST_XH_B7B-XH-A_1x07_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="CLEAN_SW_N" type="passive"/>
+        <pin num="4" name="DRAIN_SW_N" type="passive"/>
+        <pin num="5" name="K0_REQ_OUT" type="passive"/>
+        <pin num="6" name="PUMP_GATE_FB_N" type="passive"/>
+        <pin num="7" name="CHANNEL_DIAG_N" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DevKit J1 · 22 pinos</field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="EN" type="passive"/>
+        <pin num="4" name="IO4" type="passive"/>
+        <pin num="5" name="IO5" type="passive"/>
+        <pin num="6" name="IO6" type="passive"/>
+        <pin num="7" name="IO7" type="passive"/>
+        <pin num="8" name="IO15" type="passive"/>
+        <pin num="9" name="IO16" type="passive"/>
+        <pin num="10" name="IO17" type="passive"/>
+        <pin num="11" name="IO18" type="passive"/>
+        <pin num="12" name="IO8" type="passive"/>
+        <pin num="13" name="IO3" type="passive"/>
+        <pin num="14" name="IO46" type="passive"/>
+        <pin num="15" name="IO9" type="passive"/>
+        <pin num="16" name="IO10" type="passive"/>
+        <pin num="17" name="IO11" type="passive"/>
+        <pin num="18" name="IO12" type="passive"/>
+        <pin num="19" name="IO13" type="passive"/>
+        <pin num="20" name="IO14" type="passive"/>
+        <pin num="21" name="5V" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DevKit J3 · 22 pinos</field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="TX0" type="passive"/>
+        <pin num="3" name="RX0" type="passive"/>
+        <pin num="4" name="IO1" type="passive"/>
+        <pin num="5" name="IO2" type="passive"/>
+        <pin num="6" name="IO42" type="passive"/>
+        <pin num="7" name="IO41" type="passive"/>
+        <pin num="8" name="IO40" type="passive"/>
+        <pin num="9" name="IO39" type="passive"/>
+        <pin num="10" name="IO38" type="passive"/>
+        <pin num="11" name="IO37" type="passive"/>
+        <pin num="12" name="IO36" type="passive"/>
+        <pin num="13" name="IO35" type="passive"/>
+        <pin num="14" name="IO0" type="passive"/>
+        <pin num="15" name="IO45" type="passive"/>
+        <pin num="16" name="IO48" type="passive"/>
+        <pin num="17" name="IO47" type="passive"/>
+        <pin num="18" name="IO21" type="passive"/>
+        <pin num="19" name="IO20" type="passive"/>
+        <pin num="20" name="IO19" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">BH1750 · I2C principal</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I2C_MAIN_SDA" type="passive"/>
+        <pin num="4" name="I2C_MAIN_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DS3231 · I2C principal</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I2C_MAIN_SDA" type="passive"/>
+        <pin num="4" name="I2C_MAIN_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">AHT10 · I2C exclusivo</field>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="I2C_AHT_SDA" type="passive"/>
+        <pin num="4" name="I2C_AHT_SCL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J7">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Módulo ADS1115 · HDR 10 posições</field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SCL" type="passive"/>
+        <pin num="4" name="SDA" type="passive"/>
+        <pin num="5" name="ADDR" type="passive"/>
+        <pin num="6" name="ALRT" type="passive"/>
+        <pin num="7" name="A0" type="passive"/>
+        <pin num="8" name="A1" type="passive"/>
+        <pin num="9" name="A2" type="passive"/>
+        <pin num="10" name="A3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">BASIL</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V_SOIL" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SOIL1_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="J9">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">OREGANO</field>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V_SOIL" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="SOIL2_RAW" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="JP1">
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">Remover para programação USB</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="Q1">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO4405E</field>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="S" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="S" type="passive"/>
+        <pin num="4" name="G" type="input"/>
+        <pin num="5" name="D" type="passive"/>
+        <pin num="6" name="D" type="passive"/>
+        <pin num="7" name="D" type="passive"/>
+        <pin num="8" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="Q2">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC337 · 1C/2B/3E</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="Q3">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC337 · 1C/2B/3E</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="Q4">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC337 · 1C/2B/3E</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="Q5">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">BC337 · 1C/2B/3E</field>
+        <field name="Footprint">Package_TO_SOT_THT:TO-92_Inline</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="C" type="passive"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="E" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R1">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R10">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k DNP</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R11">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k DNP</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R12">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R13">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R14">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R15">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R16">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R17">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R18">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R19">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">18k 1%</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R20">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R21">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R22">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R23">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R24">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R25">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R26">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R27">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R28">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R29">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R3">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R30">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R31">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R32">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R33">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R4">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R5">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R6">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R7">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R8">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k DNP</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="R9">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k DNP</field>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP1">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">5V_PROT</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP10">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">PUMP_GATE_FB_N</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP2">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">3V3</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP3">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">GND</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP4">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">ANALOG_PG</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP5">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">ADC0</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP6">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">ADC1</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP7">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">ADC2</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP8">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">ADC3</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="TP9">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">K0_REQ_OUT</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3808G33DBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET_N" type="open_collector"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="MR_N" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS22918DBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="input"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ON" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="VOUT" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G08DBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SG" part="U4">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS22918DBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="input"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ON" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="VOUT" type="output"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="SG">
+      <uri>${KIPRJMOD}/carrier.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="K2_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="K2_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="K2_2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="K2_2" pintype="passive"/>
+      <node ref="J15" pin="2" pinfunction="3V3_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="3V3_2" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="VDD_1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="MR_N_3" pintype="input"/>
+      <node ref="U1" pin="5" pinfunction="SENSE_5" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="VDD_6" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="VCC_5" pintype="passive"/>
+    </net>
+    <net code="2" name="/5V_DEV" class="Default">
+      <node ref="J2" pin="21" pinfunction="5V_21" pintype="passive"/>
+      <node ref="JP1" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/5V_LEAK" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J11" pin="1" pinfunction="5V_LEAK_1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="VOUT_6" pintype="output"/>
+    </net>
+    <net code="4" name="/5V_PROT" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="5V_PROT_1" pintype="passive"/>
+      <node ref="JP1" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="S_1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="S_3" pintype="passive"/>
+      <node ref="TP1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VIN_1" pintype="input"/>
+      <node ref="U4" pin="1" pinfunction="VIN_1" pintype="input"/>
+    </net>
+    <net code="5" name="/5V_SOIL" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="5V_SOIL_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="5V_SOIL_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="5V_SOIL_1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="VOUT_6" pintype="output"/>
+    </net>
+    <net code="6" name="/ADC0" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="K1/A2_3" pintype="passive"/>
+      <node ref="J7" pin="7" pinfunction="A0_7" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/ADC1" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="D2" pin="3" pinfunction="K1/A2_3" pintype="passive"/>
+      <node ref="J7" pin="8" pinfunction="A1_8" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="TP6" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/ADC2" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="K1/A2_3" pintype="passive"/>
+      <node ref="J7" pin="9" pinfunction="A2_9" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="TP7" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/ADC3" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="D4" pin="3" pinfunction="K1/A2_3" pintype="passive"/>
+      <node ref="J7" pin="10" pinfunction="A3_10" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="/ANALOG_PG" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="RESET_N_1" pintype="open_collector"/>
+      <node ref="U2" pin="3" pinfunction="ON_3" pintype="input"/>
+      <node ref="U3" pin="1" pinfunction="A_1" pintype="input"/>
+    </net>
+    <net code="11" name="/CHANNEL_DIAG_N" class="Default">
+      <node ref="J15" pin="7" pinfunction="CHANNEL_DIAG_N_7" pintype="passive"/>
+      <node ref="J3" pin="18" pinfunction="IO21_18" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="/CLEAN_SW_N" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="J13" pin="1" pinfunction="CLEAN_SW_N_1" pintype="passive"/>
+      <node ref="J15" pin="3" pinfunction="CLEAN_SW_N_3" pintype="passive"/>
+      <node ref="J2" pin="8" pinfunction="IO15_8" pintype="passive"/>
+      <node ref="R28" pin="2" pintype="passive"/>
+    </net>
+    <net code="13" name="/DOSE_GATE_REQ" class="Default">
+      <node ref="J2" pin="10" pinfunction="IO17_10" pintype="passive"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="/DRAIN_SW_N" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="J14" pin="1" pinfunction="DRAIN_SW_N_1" pintype="passive"/>
+      <node ref="J15" pin="4" pinfunction="DRAIN_SW_N_4" pintype="passive"/>
+      <node ref="J2" pin="20" pinfunction="IO14_20" pintype="passive"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+    </net>
+    <net code="15" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="A1_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J14" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J15" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J2" pin="22" pinfunction="GND_22" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J3" pin="21" pinfunction="GND_21" pintype="passive"/>
+      <node ref="J3" pin="22" pinfunction="GND_22" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J7" pin="5" pinfunction="ADDR_5" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="Q5" pin="3" pinfunction="E_3" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/I2C_AHT_SCL" class="Default">
+      <node ref="J2" pin="5" pinfunction="IO5_5" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="I2C_AHT_SCL_4" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/I2C_AHT_SDA" class="Default">
+      <node ref="J2" pin="4" pinfunction="IO4_4" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="I2C_AHT_SDA_3" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+    </net>
+    <net code="18" name="/I2C_MAIN_SCL" class="Default">
+      <node ref="J2" pin="15" pinfunction="IO9_15" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="I2C_MAIN_SCL_4" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="I2C_MAIN_SCL_4" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="SCL_3" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="19" name="/I2C_MAIN_SDA" class="Default">
+      <node ref="J2" pin="12" pinfunction="IO8_12" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="I2C_MAIN_SDA_3" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="I2C_MAIN_SDA_3" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="SDA_4" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+    </net>
+    <net code="20" name="/LEAK_EN" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="Y_4" pintype="output"/>
+      <node ref="U4" pin="3" pinfunction="ON_3" pintype="input"/>
+    </net>
+    <net code="21" name="/LEAK_PWR" class="Default">
+      <node ref="J2" pin="9" pinfunction="IO16_9" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="B_2" pintype="input"/>
+    </net>
+    <net code="22" name="/LED_CMD" class="Default">
+      <node ref="J2" pin="19" pinfunction="IO13_19" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="/PUMP_GATE_FB_N" class="Default">
+      <node ref="J15" pin="6" pinfunction="PUMP_GATE_FB_N_6" pintype="passive"/>
+      <node ref="J2" pin="11" pinfunction="IO18_11" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="TP10" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="/RELAY1_N" class="Default">
+      <node ref="J12" pin="3" pinfunction="RELAY1_N_3" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="25" name="/RELAY2_N" class="Default">
+      <node ref="J12" pin="4" pinfunction="RELAY2_N_4" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="26" name="/RELAY3_N" class="Default">
+      <node ref="J12" pin="5" pinfunction="RELAY3_N_5" pintype="passive"/>
+      <node ref="Q4" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="27" name="/RELAY4_N" class="Default">
+      <node ref="J12" pin="6" pinfunction="RELAY4_N_6" pintype="passive"/>
+      <node ref="Q5" pin="1" pinfunction="C_1" pintype="passive"/>
+    </net>
+    <net code="28" name="/RELAY_BASIL" class="Default">
+      <node ref="J2" pin="16" pinfunction="IO10_16" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="29" name="/RELAY_OREGANO" class="Default">
+      <node ref="J2" pin="17" pinfunction="IO11_17" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="30" name="/RELAY_SCALLION" class="Default">
+      <node ref="J2" pin="18" pinfunction="IO12_18" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="31" name="Net-(F1-Pad2)" class="Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="Q1" pin="5" pinfunction="D_5" pintype="passive"/>
+      <node ref="Q1" pin="6" pinfunction="D_6" pintype="passive"/>
+      <node ref="Q1" pin="7" pinfunction="D_7" pintype="passive"/>
+      <node ref="Q1" pin="8" pinfunction="D_8" pintype="passive"/>
+    </net>
+    <net code="32" name="Net-(J1-5V_IN)" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="5V_IN_1" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(J8-SOIL1_RAW)" class="Default">
+      <node ref="J8" pin="3" pinfunction="SOIL1_RAW_3" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(J9-SOIL2_RAW)" class="Default">
+      <node ref="J9" pin="3" pinfunction="SOIL2_RAW_3" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(J10-SOIL3_RAW)" class="Default">
+      <node ref="J10" pin="3" pinfunction="SOIL3_RAW_3" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(J11-LEAK_RAW)" class="Default">
+      <node ref="J11" pin="3" pinfunction="LEAK_RAW_3" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(J15-K0_REQ_OUT)" class="Default">
+      <node ref="J15" pin="5" pinfunction="K0_REQ_OUT_5" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="TP9" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(Q1-G)" class="Default">
+      <node ref="Q1" pin="4" pinfunction="G_4" pintype="input"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(Q2-B)" class="Default">
+      <node ref="Q2" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="40" name="Net-(Q3-B)" class="Default">
+      <node ref="Q3" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(Q4-B)" class="Default">
+      <node ref="Q4" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="Net-(Q5-B)" class="Default">
+      <node ref="Q5" pin="2" pinfunction="B_2" pintype="input"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+    </net>
+    <net code="43" name="Net-(U2-QOD)" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="QOD_5" pintype="passive"/>
+    </net>
+    <net code="44" name="Net-(U4-QOD)" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="QOD_5" pintype="passive"/>
+    </net>
+    <net code="45" name="unconnected-(J2-EN-Pad3)" class="Default">
+      <node ref="J2" pin="3" pinfunction="EN_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(J2-IO3-Pad13)" class="Default">
+      <node ref="J2" pin="13" pinfunction="IO3_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(J2-IO6-Pad6)" class="Default">
+      <node ref="J2" pin="6" pinfunction="IO6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(J2-IO7-Pad7)" class="Default">
+      <node ref="J2" pin="7" pinfunction="IO7_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(J2-IO46-Pad14)" class="Default">
+      <node ref="J2" pin="14" pinfunction="IO46_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(J3-IO0-Pad14)" class="Default">
+      <node ref="J3" pin="14" pinfunction="IO0_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(J3-IO1-Pad4)" class="Default">
+      <node ref="J3" pin="4" pinfunction="IO1_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(J3-IO2-Pad5)" class="Default">
+      <node ref="J3" pin="5" pinfunction="IO2_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(J3-IO19-Pad20)" class="Default">
+      <node ref="J3" pin="20" pinfunction="IO19_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(J3-IO20-Pad19)" class="Default">
+      <node ref="J3" pin="19" pinfunction="IO20_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(J3-IO35-Pad13)" class="Default">
+      <node ref="J3" pin="13" pinfunction="IO35_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(J3-IO36-Pad12)" class="Default">
+      <node ref="J3" pin="12" pinfunction="IO36_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(J3-IO37-Pad11)" class="Default">
+      <node ref="J3" pin="11" pinfunction="IO37_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(J3-IO38-Pad10)" class="Default">
+      <node ref="J3" pin="10" pinfunction="IO38_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(J3-IO39-Pad9)" class="Default">
+      <node ref="J3" pin="9" pinfunction="IO39_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(J3-IO40-Pad8)" class="Default">
+      <node ref="J3" pin="8" pinfunction="IO40_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(J3-IO41-Pad7)" class="Default">
+      <node ref="J3" pin="7" pinfunction="IO41_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(J3-IO42-Pad6)" class="Default">
+      <node ref="J3" pin="6" pinfunction="IO42_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(J3-IO45-Pad15)" class="Default">
+      <node ref="J3" pin="15" pinfunction="IO45_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(J3-IO47-Pad17)" class="Default">
+      <node ref="J3" pin="17" pinfunction="IO47_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(J3-IO48-Pad16)" class="Default">
+      <node ref="J3" pin="16" pinfunction="IO48_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(J3-RX0-Pad3)" class="Default">
+      <node ref="J3" pin="3" pinfunction="RX0_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(J3-TX0-Pad2)" class="Default">
+      <node ref="J3" pin="2" pinfunction="TX0_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(J7-ALRT-Pad6)" class="Default">
+      <node ref="J7" pin="6" pinfunction="ALRT_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U1-CT-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U2-CT-Pad4)" class="Default">
+      <node ref="U2" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U4-CT-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="CT_4" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,56 @@
+{
+  "data": "2026-12-11",
+  "cep": "41830-480",
+  "moeda": "BRL",
+  "status": "Pesquisa parcial de preços. Não é pedido nem liberação de montagem. Não há cotação integral do BOM.",
+  "fornecedores": {
+    "UsinaInfo": {"produtos_pix":102.64,"ajuste_arredondamento_carrinho":-0.01,"frete":17.02,"transportadora":"JT Express","prazo_exibido":"20 a 23 dias úteis","aviso":"Expedição em férias; página informa envio em 04/01, sem ano explícito. Interpretar e confirmar como próxima retomada em janeiro de 2027.","confirmacao":"Itens e frete conferidos no carrinho com CEP informado. Pedido não realizado."},
+    "AliExpress": {"produtos":47.76,"frete":0,"impostos_estimados_anuncios_selecionados":12.09,"total_estimado":59.85,"confirmacao":"Quatro lotes selecionados no carrinho; bombas importadas desmarcadas. Destino Bahia/Salvador após seleção do CEP. Checkout solicita login; valor final dos tributos não confirmado."}
+  },
+  "subtotal_parcial_entregue_estimado":179.51,
+  "ofertas": [
+    {"bom":"C01","loja":"AliExpress","item":"Kit com 3 sensores capacitivos V1.2 comuns","embalagens":1,"pecas_por_embalagem":3,"produtos":17.62,"impostos_estimados":4.46,"url":"https://pt.aliexpress.com/item/1005013568402663.html","observacao":"Alternativa sem encapsulamento à CS12-PRO, não equivalente em proteção contra umidade. Variante 3pcs A1. Confirmar tensão e proteger eletrônica. Preço limitado a um lote por comprador no anúncio."},
+    {"bom":"C02","loja":"UsinaInfo","item":"Bomba JT100 3–5 V","embalagens":3,"pecas_por_embalagem":1,"produtos":49.82,"url":"https://www.usinainfo.com.br/bombinha-de-agua-e-ar/mini-bomba-de-agua-submersa-3v-5v-jt100-15lmin-4927.html","observacao":"Subtotal Pix do carrinho; há arredondamento em relação ao preço unitário exibido. Corrente e vazão precisam de ensaio."},
+    {"bom":"C03","loja":"AliExpress","item":"Módulo ADS1115","embalagens":1,"pecas_por_embalagem":1,"produtos":11.04,"impostos_estimados":2.79,"url":"https://pt.aliexpress.com/item/1005005973975124.html","observacao":"Variante ADS1115 module; módulo montado, confirmar headers e identificação do CI ao receber."},
+    {"bom":"C05","loja":"UsinaInfo","item":"BC337, kit com 5","embalagens":1,"pecas_por_embalagem":5,"produtos":4.03,"url":"https://www.usinainfo.com.br/transistor-bc/transistor-bc337-para-projetos-kit-com-5-unidades-2998.html","observacao":"Compra condicional à interface do relé existente."},
+    {"bom":"C06","loja":"UsinaInfo","item":"Resistor 1 kΩ, kit com 10","embalagens":1,"pecas_por_embalagem":10,"produtos":2.52,"url":"https://www.usinainfo.com.br/resistor-14-watt/resistor-1k-14w-kit-com-10-unidades-2974.html"},
+    {"bom":"C07","loja":"UsinaInfo","item":"Resistor 10 kΩ, kit com 10","embalagens":1,"pecas_por_embalagem":10,"produtos":2.52,"url":"https://www.usinainfo.com.br/resistor-14-watt/resistor-10k-14w-kit-com-10-unidades-2975.html"},
+    {"bom":"C08","loja":"UsinaInfo","item":"Resistor 4,7 kΩ, kit com 10","embalagens":1,"pecas_por_embalagem":10,"produtos":2.18,"url":"https://www.usinainfo.com.br/resistor-14-watt/resistor-4k7-14w-kit-com-10-unidades-3773.html","observacao":"Necessidade depende dos pull-ups presentes nos módulos."},
+    {"bom":"C09","loja":"AliExpress","item":"1N5819 DO-41, lote com 50","embalagens":1,"pecas_por_embalagem":50,"produtos":10.51,"impostos_estimados":2.67,"url":"https://pt.aliexpress.com/item/1005005539516519.html","observacao":"Usar três. Lote maior reduz necessidade de terceiro frete; comparar com compra local avulsa. Qualificar corrente real das bombas."},
+    {"bom":"C10","loja":"AliExpress","item":"Cerâmico de disco 100 nF/50 V, lote com 100","embalagens":1,"pecas_por_embalagem":100,"produtos":8.59,"impostos_estimados":2.17,"url":"https://pt.aliexpress.com/item/1005006378388179.html","observacao":"Com pernas. Dielétrico X7R não confirmado; candidato econômico. Título contém referência inconsistente 104pF; descrição anuncia 100 nF/0,1 µF. Conferir especificação antes do pagamento e medir amostras recebidas."},
+    {"bom":"C11","loja":"UsinaInfo","item":"Eletrolítico 470 µF/35 V","embalagens":2,"pecas_por_embalagem":1,"produtos":5.05,"url":"https://www.usinainfo.com.br/capacitor-eletrolitico/capacitor-eletrolitico-470uf-35v-7257.html","observacao":"Tensão superior à mínima de 16 V; confirmar espaço. Subtotal Pix real, com arredondamento."},
+    {"bom":"C12","loja":"UsinaInfo","item":"Porta-fusível em fio 5x20 mm","embalagens":1,"pecas_por_embalagem":1,"produtos":4.14,"url":"https://www.usinainfo.com.br/porta-fusivel/porta-fusivel-de-vidro-meio-fio-15mm2-5x20-20ag-7089.html","observacao":"Fusível ainda não incluído: corrente e curva dependem do dimensionamento."},
+    {"bom":"M02","loja":"UsinaInfo","item":"Borne KRE de 2 vias","embalagens":4,"pecas_por_embalagem":1,"produtos":10.15,"url":"https://www.usinainfo.com.br/borne-kre-e-xt60/conector-borne-kre-12mm-2-vias-azul-3077.html","observacao":"Reserva de oito posições adicionais; reutilizar os bornes do módulo de relés para as bombas. Conferir passo e corrente."},
+    {"bom":"M03","loja":"UsinaInfo","item":"Fio flexível 0,50 mm² branco, 5 m","embalagens":1,"pecas_por_embalagem":1,"produtos":9.39,"url":"https://www.usinainfo.com.br/cabo-flexivel/cabo-flexivel-tiaflex-5m-fio-050mm-20awg-branco-4367.html","observacao":"Cotação de um rolo; identificar polaridades nas pontas e conferir comprimentos finais."},
+    {"bom":"M04","loja":"UsinaInfo","item":"Fio flexível 26 AWG cinza, 5 m","embalagens":1,"pecas_por_embalagem":1,"produtos":3.86,"url":"https://www.usinainfo.com.br/cabo-flexivel/cabo-flexivel-tiaflex-5m-fio-014mm-26awg-cinza-2681.html","observacao":"Identificar os sinais. Manter barramento I2C curto."},
+    {"bom":"M05","loja":"UsinaInfo","item":"Barra fêmea 1x40, passo 2,54 mm","embalagens":2,"pecas_por_embalagem":1,"produtos":8.99,"url":"https://www.usinainfo.com.br/barras-de-pinos/barra-de-40-pinos-254mm-femea-conector-empilhavel-para-pci-3109.html","observacao":"Quantidade de reserva para corte. Conferir encaixe dos módulos reais; ADS1115 nacional anuncia barra macho inclusa, confirmar no importado."}
+  ],
+  "alternativas_fora_do_subtotal": [
+    {"bom":"C01","loja":"UsinaInfo","preco_tres_pix":34.03,"url":"https://www.usinainfo.com.br/sensor-de-solo/sensor-de-umidade-de-solo-capacitivo-5v-jumper-5134.html","estado":"Disponível; sonda comum"},
+    {"bom":"C01","loja":"UsinaInfo","url":"https://www.usinainfo.com.br/sensor-de-solo/sensor-de-umidade-de-solo-capacitivo-5v-encapsulado-em-resina-jumper-9397.html","estado":"CS12-PRO indisponível na página ao vivo"},
+    {"bom":"C03","loja":"UsinaInfo","produtos":22.34,"url":"https://www.usinainfo.com.br/conversor-ad-da-arduino/conversor-analogico-digital-ads1115-16-bits-4-canais-adc-8069.html"},
+    {"bom":"C04","loja":"UsinaInfo","produtos":0.78,"url":"https://www.usinainfo.com.br/resistor-14-watt/resistor-18k-14w-kit-com-10-unidades-4731.html","estado":"Kit com 10 de 18 kΩ, tolerância 5%, diferente dos 1% do BOM. Não incluído como equivalente aprovado."},
+    {"bom":"C04","loja":"AliExpress","produtos":16.23,"url":"https://pt.aliexpress.com/item/1005002580212574.html","estado":"Variante 18K Ohm selecionada, 20 peças, 1%, mas 1 W. Corpo maior e preço sem frete/tributos finais. Não incluído."},
+    {"bom":"C09","loja":"Baú da Eletrônica","preco_unitario_pix_indexado":0.21,"url":"https://www.baudaeletronica.com.br/componentes-eletronicos/diododiodo/diodo-retificador","estado":"Preço público indexado. Frete para o CEP não confirmado; não somar como se compartilhasse frete da UsinaInfo."},
+    {"bom":"C09","loja":"Proesi","preco_unitario_indexado":0.33,"url":"https://www.proesi.com.br/1n5819-diodo-schottky","estado":"Preço público indexado; site informa mínimo de pedido R$50. Frete não confirmado."},
+    {"bom":"C14","loja":"UsinaInfo","url":"https://www.usinainfo.com.br/conectores-e-adaptadores/jack-p4-femea-com-borne-a-parafuso-21x55mm-2843.html","estado":"Preço indexado divergente entre páginas, de R$4,66 a R$6,29. Não fixado no subtotal. Conferir plugue real da fonte."},
+    {"bom":"M01","loja":"Eletrônica System","produtos_indexado":10.00,"url":"https://www.eletronicasystem.com.br/produto/placa-100-x-150-ilhada-fenolite-r80-0384","estado":"100x150 mm ilhada. Frete e estoque ao vivo não confirmados."},
+    {"bom":"M01","loja":"UsinaInfo","produtos":10.00,"url":"https://www.usinainfo.com.br/placa-de-fibra-de-vidro/placa-de-circuito-impresso-ilhada-1247-furos-simples-8x12cm-8978.html","estado":"80x120 mm: alternativa de tamanho, depende de conferir disposição real. Fora do subtotal."},
+    {"bom":"H01","loja":"UsinaInfo","url":"https://www.usinainfo.com.br/irrigacao-por-gotejamento/mangueira-de-gotejamento-microtubo-para-irrigacao-14-venda-por-metro-5552.html","estado":"Indisponível na busca da loja. Diâmetro deve corresponder à bomba; não comprar tubo 4x6 mm automaticamente."},
+    {"bom":"O01/O02","loja":"UsinaInfo","preco_unitario_pix":19.63,"url":"https://www.usinainfo.com.br/sensor-de-nivel/sensor-de-nivel-de-agua-horizontal-tipo-boia-5515.html","estado":"Duas boias somariam aproximadamente R$39,26 em produtos; cotadas à parte, sem novo frete simulado."}
+  ],
+  "comparacoes": {
+    "nucleo_usina_3_sondas_3_bombas_1_adc":{"produtos_pix":106.19,"frete":17.06,"total":123.25},
+    "usina_13_linhas_antes_de_separar_importados":{"produtos_pix":159.01,"frete":17.47,"total":176.48,"nota":"Não inclui os diodos e cerâmicos importados; não comparar diretamente como se cobrisse os mesmos itens do subtotal de R$179,51."},
+    "multi_robotica":{"sensores_tres":29.70,"bombas_tres":29.70,"estado":"Simulador ao vivo não ofereceu método de entrega para o CEP. Não classificado como fornecedor mais barato entregue."},
+    "saravati":{"estado":"Sensor capacitivo de R$10,90 está fora de estoque na página ao vivo."},
+    "bombas_aliexpress_rejeitadas":{"tres_bombas":11.34,"frete":42.66,"url":"https://pt.aliexpress.com/item/1005005343158810.html","estado":"Variante Horizontal. Desmarcada da cesta; frete elimina boa parte da vantagem e características precisam de confirmação."}
+  },
+  "regras_tributarias_consultadas": {
+    "receita":"https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/remessas-postal-e-expressa/preciso-pagar-impostos-nas-compras-internacionais/quais-sao-os-impostos-devidos",
+    "bahia":"https://mbusca.sefaz.ba.gov.br/DITRI/normas_complementares/decretos/decreto_2012_13780_ricms_texto_2021.pdf",
+    "regra":"Página da Receita atualizada em setembro de 2026 informa II zero em PRC até US$50 de valor aduaneiro; acima, 60% com desconto de US$30. Bahia: 20% ICMS por dentro. Fora do PRC: II de 60% independentemente do limite. Confirmar recolhimento do anúncio no checkout.",
+    "simulacao_ali_parcial_sem_outras_tarifas":{"base":47.76,"ii":0,"icms":11.94,"total":59.70},
+    "nota":"Subtotal entregue usa a soma das estimativas exibidas pela plataforma, R$12,09, mais conservadora que a simulação de ICMS. Não somar os dois cálculos. Não foram confirmadas eventuais tarifas de pagamento ou serviço no checkout. Cupons e moedas não aplicados. Não pressupõe benefício de novo usuário."
+  }
+}

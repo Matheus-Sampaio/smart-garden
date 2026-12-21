@@ -1,0 +1,34 @@
+{
+  "placa": "SmartGarden-R03",
+  "dimensoes_mm": [
+    100,
+    100
+  ],
+  "roteador": "FreeRouting 2.0.1",
+  "controle": "Mesmos componentes, posicionamento, redes e larguras. Face simples com F.Cu bloqueada e sem pontes. Contagem de conexões pelo KiCad após preencher o plano GND da face permitida.",
+  "resultados": [
+    {
+      "faces": "one",
+      "conexoes_pendentes": 29,
+      "vias": 0,
+      "trilhas_por_face_e_largura": {
+        "('B.Cu', 0.3)": 298,
+        "('B.Cu', 0.5)": 91,
+        "('B.Cu', 0.8)": 165
+      }
+    },
+    {
+      "faces": "two",
+      "conexoes_pendentes": 0,
+      "vias": 6,
+      "trilhas_por_face_e_largura": {
+        "('B.Cu', 0.3)": 162,
+        "('B.Cu', 0.5)": 50,
+        "('B.Cu', 0.8)": 71,
+        "('F.Cu', 0.3)": 132,
+        "('F.Cu', 0.5)": 42,
+        "('F.Cu', 0.8)": 89
+      }
+    }
+  ]
+}

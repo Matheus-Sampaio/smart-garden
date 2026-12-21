@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1190" viewBox="4 77 110 85">
+  <title>Smart Garden · Carrier Q01</title>
+  <rect x="4" y="77" width="110" height="85" fill="#edf0e8"/>
+  <g font-family="Arial,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <text x="10" y="81" font-size="2.4" text-anchor="start" fill="#18372c" font-weight="700">Smart Garden · Carrier Q01</text>
+    <rect x="6" y="82" width="106" height="78" rx="1.3" fill="#fffef8" stroke="#ccd5c8" stroke-width=".2"/>
+<text x="8" y="86.3" font-size="1.9" text-anchor="start" fill="#18372c" font-weight="700">3  Entradas analógicas e filtros</text>
+<text x="10" y="90" font-size="1.05" text-anchor="start" fill="#3e6156" font-weight="700">Manjericão · A0</text>
+<text x="62" y="90" font-size="1.05" text-anchor="start" fill="#3e6156" font-weight="700">Orégano · A1</text>
+<text x="10" y="125" font-size="1.05" text-anchor="start" fill="#3e6156" font-weight="700">Cebolinha · A2</text>
+<text x="62" y="125" font-size="1.05" text-anchor="start" fill="#3e6156" font-weight="700">Vazamento · A3</text>
+<polyline points="18,99 25,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="29,99 32,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,99 38,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,99 43,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="43,99 46,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="46,99 54,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,99 32,105" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,99 38,105" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="43,94 43,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="46,99 46,108" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="46,108 47,108" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,109 32,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,114 38,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,114 50,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="50,111 50,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,109 38,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="50,103 50,105" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="50,103 55,103" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="70,99 77,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="81,99 84,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,99 90,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,99 95,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="95,99 98,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="98,99 106,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,99 84,105" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,99 90,105" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="95,94 95,99" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="98,99 98,108" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="98,108 99,108" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,109 84,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,114 90,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,114 102,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="102,111 102,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,109 90,114" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="102,103 102,105" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="102,103 107,103" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="18,134 25,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="29,134 32,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,134 38,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,134 43,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="43,134 46,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="46,134 54,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,134 32,140" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,134 38,140" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="43,129 43,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="46,134 46,143" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="46,143 47,143" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,144 32,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="32,149 38,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,149 50,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="50,146 50,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="38,144 38,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="50,138 50,140" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="50,138 55,138" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="70,134 77,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="81,134 84,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,134 90,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,134 95,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="95,134 98,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="98,134 106,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,134 84,140" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,134 90,140" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="95,129 95,134" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="98,134 98,143" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="98,143 99,143" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,144 84,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="84,149 90,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,149 102,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="102,146 102,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="90,144 90,149" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="102,138 102,140" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="102,138 107,138" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="18,97 20,97" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="18,98 20,98" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="70,97 72,97" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="70,98 72,98" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="18,132 20,132" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="18,133 20,133" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="70,132 72,132" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="70,133 72,133" stroke="#216047" fill="none" stroke-width="0.13"/>
+<g transform="translate(13 98)"><rect x="-4" y="-1.58" width="8" height="3.16" fill="#fff1c9" stroke="#29433a" stroke-width=".15"/><polyline points="5,-1 4,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="-0.72" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">1 5V_SOIL</text><polyline points="5,0 4,0" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="0.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">2 GND</text><polyline points="5,1 4,1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="1.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">3 SOIL1_RAW</text></g><text x="13" y="96.02" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">J8  BASIL</text>
+<g transform="translate(27 99)"><polyline points="-1,-0.33 1,-0.33 1,0.33 -1,0.33 -1,-0.33" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="2,0 1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="27" y="97.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">R12  18k 1%</text>
+<g transform="translate(32 107)"><polyline points="-0.33,-1 -0.33,1 0.33,1 0.33,-1 -0.33,-1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="33" y="107.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">R13  18k 1%</text>
+<g transform="translate(38 107)"><polyline points="0,-1 0,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,0.24 0,1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,-0.24 0.65,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,0.24 0.65,0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="39" y="107.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">C10  100n</text>
+<g transform="translate(50 108)"><polyline points="-2,0 0,0" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1.25" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-0.45 0,0.65" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,1.45 0,2" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,-0.45 0.52,-0.45 0,-1.25 -0.52,-0.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,-1.07 -0.53,-1.25 0.53,-1.25 0.53,-1.43" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,1.45 0.52,1.45 0,0.65 -0.52,1.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,0.83 -0.53,0.65 0.53,0.65 0.53,0.47" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,3 0,2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,-3 0,-2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="-3,0 -2,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="51" y="108.5" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">D1  BAT54S DNP</text>
+<g transform="translate(45 94)"><circle cx="-0.58" cy="0" r="0.37" fill="none" stroke="#29433a" stroke-width=".15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="45" y="92.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">TP5</text>
+<g transform="translate(65 98)"><rect x="-4" y="-1.58" width="8" height="3.16" fill="#fff1c9" stroke="#29433a" stroke-width=".15"/><polyline points="5,-1 4,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="-0.72" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">1 5V_SOIL</text><polyline points="5,0 4,0" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="0.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">2 GND</text><polyline points="5,1 4,1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="1.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">3 SOIL2_RAW</text></g><text x="65" y="96.02" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">J9  OREGANO</text>
+<g transform="translate(79 99)"><polyline points="-1,-0.33 1,-0.33 1,0.33 -1,0.33 -1,-0.33" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="2,0 1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="79" y="97.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">R14  18k 1%</text>
+<g transform="translate(84 107)"><polyline points="-0.33,-1 -0.33,1 0.33,1 0.33,-1 -0.33,-1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="85" y="107.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">R15  18k 1%</text>
+<g transform="translate(90 107)"><polyline points="0,-1 0,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,0.24 0,1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,-0.24 0.65,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,0.24 0.65,0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="91" y="107.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">C11  100n</text>
+<g transform="translate(102 108)"><polyline points="-2,0 0,0" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1.25" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-0.45 0,0.65" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,1.45 0,2" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,-0.45 0.52,-0.45 0,-1.25 -0.52,-0.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,-1.07 -0.53,-1.25 0.53,-1.25 0.53,-1.43" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,1.45 0.52,1.45 0,0.65 -0.52,1.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,0.83 -0.53,0.65 0.53,0.65 0.53,0.47" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,3 0,2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,-3 0,-2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="-3,0 -2,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="103" y="108.5" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">D2  BAT54S DNP</text>
+<g transform="translate(97 94)"><circle cx="-0.58" cy="0" r="0.37" fill="none" stroke="#29433a" stroke-width=".15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="97" y="92.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">TP6</text>
+<g transform="translate(13 133)"><rect x="-4" y="-1.58" width="8" height="3.16" fill="#fff1c9" stroke="#29433a" stroke-width=".15"/><polyline points="5,-1 4,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="-0.72" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">1 5V_SOIL</text><polyline points="5,0 4,0" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="0.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">2 GND</text><polyline points="5,1 4,1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="1.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">3 SOIL3_RAW</text></g><text x="13" y="131.02" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">J10  SCALLION</text>
+<g transform="translate(27 134)"><polyline points="-1,-0.33 1,-0.33 1,0.33 -1,0.33 -1,-0.33" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="2,0 1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="27" y="132.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">R16  18k 1%</text>
+<g transform="translate(32 142)"><polyline points="-0.33,-1 -0.33,1 0.33,1 0.33,-1 -0.33,-1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="33" y="142.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">R17  18k 1%</text>
+<g transform="translate(38 142)"><polyline points="0,-1 0,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,0.24 0,1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,-0.24 0.65,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,0.24 0.65,0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="39" y="142.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">C12  100n</text>
+<g transform="translate(50 143)"><polyline points="-2,0 0,0" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1.25" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-0.45 0,0.65" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,1.45 0,2" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,-0.45 0.52,-0.45 0,-1.25 -0.52,-0.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,-1.07 -0.53,-1.25 0.53,-1.25 0.53,-1.43" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,1.45 0.52,1.45 0,0.65 -0.52,1.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,0.83 -0.53,0.65 0.53,0.65 0.53,0.47" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,3 0,2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,-3 0,-2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="-3,0 -2,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="51" y="143.5" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">D3  BAT54S DNP</text>
+<g transform="translate(45 129)"><circle cx="-0.58" cy="0" r="0.37" fill="none" stroke="#29433a" stroke-width=".15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="45" y="127.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">TP7</text>
+<g transform="translate(65 133)"><rect x="-4" y="-1.58" width="8" height="3.16" fill="#fff1c9" stroke="#29433a" stroke-width=".15"/><polyline points="5,-1 4,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="-0.72" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">1 5V_LEAK</text><polyline points="5,0 4,0" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="0.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">2 GND</text><polyline points="5,1 4,1" stroke="#29433a" fill="none" stroke-width="0.13"/><text x="3.8" y="1.28" font-size="0.64" text-anchor="end" fill="#293b34" font-weight="400">3 LEAK_RAW</text></g><text x="65" y="131.02" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">J11  LEAK</text>
+<g transform="translate(79 134)"><polyline points="-1,-0.33 1,-0.33 1,0.33 -1,0.33 -1,-0.33" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="2,0 1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="79" y="132.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">R18  18k 1%</text>
+<g transform="translate(84 142)"><polyline points="-0.33,-1 -0.33,1 0.33,1 0.33,-1 -0.33,-1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="85" y="142.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">R19  18k 1%</text>
+<g transform="translate(90 142)"><polyline points="0,-1 0,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,0.24 0,1" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,-0.24 0.65,-0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.65,0.24 0.65,0.24" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,2 0,1" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="91" y="142.15" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">C13  100n</text>
+<g transform="translate(102 143)"><polyline points="-2,0 0,0" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-2 0,-1.25" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,-0.45 0,0.65" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,1.45 0,2" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,-0.45 0.52,-0.45 0,-1.25 -0.52,-0.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,-1.07 -0.53,-1.25 0.53,-1.25 0.53,-1.43" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.52,1.45 0.52,1.45 0,0.65 -0.52,1.45" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="-0.53,0.83 -0.53,0.65 0.53,0.65 0.53,0.47" stroke="#29433a" fill="none" stroke-width="0.15"/><polyline points="0,3 0,2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="0,-3 0,-2" stroke="#29433a" fill="none" stroke-width="0.13"/><polyline points="-3,0 -2,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="103" y="143.5" font-size="0.79" text-anchor="left" fill="#243b35" font-weight="600">D4  BAT54S DNP</text>
+<g transform="translate(97 129)"><circle cx="-0.58" cy="0" r="0.37" fill="none" stroke="#29433a" stroke-width=".15"/><polyline points="-2,0 -1,0" stroke="#29433a" fill="none" stroke-width="0.13"/></g><text x="97" y="127.5" font-size="0.79" text-anchor="middle" fill="#243b35" font-weight="600">TP8</text>
+<circle cx="32" cy="99" r=".24" fill="#216047"/>
+<circle cx="38" cy="99" r=".24" fill="#216047"/>
+<circle cx="43" cy="99" r=".24" fill="#216047"/>
+<circle cx="46" cy="99" r=".24" fill="#216047"/>
+<circle cx="38" cy="114" r=".24" fill="#216047"/>
+<circle cx="84" cy="99" r=".24" fill="#216047"/>
+<circle cx="90" cy="99" r=".24" fill="#216047"/>
+<circle cx="95" cy="99" r=".24" fill="#216047"/>
+<circle cx="98" cy="99" r=".24" fill="#216047"/>
+<circle cx="90" cy="114" r=".24" fill="#216047"/>
+<circle cx="32" cy="134" r=".24" fill="#216047"/>
+<circle cx="38" cy="134" r=".24" fill="#216047"/>
+<circle cx="43" cy="134" r=".24" fill="#216047"/>
+<circle cx="46" cy="134" r=".24" fill="#216047"/>
+<circle cx="38" cy="149" r=".24" fill="#216047"/>
+<circle cx="84" cy="134" r=".24" fill="#216047"/>
+<circle cx="90" cy="134" r=".24" fill="#216047"/>
+<circle cx="95" cy="134" r=".24" fill="#216047"/>
+<circle cx="98" cy="134" r=".24" fill="#216047"/>
+<circle cx="90" cy="149" r=".24" fill="#216047"/>
+<text x="54.16" y="98.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">ADC0</text>
+<polyline points="38,114 38,114.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="37.34,114.62 38.66,114.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="37.58,114.86 38.42,114.86" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="37.81,115.1 38.19,115.1" stroke="#216047" fill="none" stroke-width="0.13"/>
+<text x="55.16" y="102.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">3V3</text>
+<text x="106.16" y="98.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">ADC1</text>
+<polyline points="90,114 90,114.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="89.34,114.62 90.66,114.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="89.58,114.86 90.42,114.86" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="89.81,115.1 90.19,115.1" stroke="#216047" fill="none" stroke-width="0.13"/>
+<text x="107.16" y="102.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">3V3</text>
+<text x="54.16" y="133.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">ADC2</text>
+<polyline points="38,149 38,149.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="37.34,149.62 38.66,149.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="37.58,149.86 38.42,149.86" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="37.81,150.1 38.19,150.1" stroke="#216047" fill="none" stroke-width="0.13"/>
+<text x="55.16" y="137.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">3V3</text>
+<text x="106.16" y="133.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">ADC3</text>
+<polyline points="90,149 90,149.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="89.34,149.62 90.66,149.62" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="89.58,149.86 90.42,149.86" stroke="#216047" fill="none" stroke-width="0.13"/>
+<polyline points="89.81,150.1 90.19,150.1" stroke="#216047" fill="none" stroke-width="0.13"/>
+<text x="107.16" y="137.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">3V3</text>
+<text x="20.16" y="96.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">5V_SOIL</text>
+<text x="20.16" y="97.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">GND</text>
+<text x="72.16" y="96.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">5V_SOIL</text>
+<text x="72.16" y="97.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">GND</text>
+<text x="20.16" y="131.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">5V_SOIL</text>
+<text x="20.16" y="132.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">GND</text>
+<text x="72.16" y="131.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">5V_LEAK</text>
+<text x="72.16" y="132.72" font-size="0.79" text-anchor="start" fill="#216047" font-weight="500">GND</text>
+  </g>
+</svg>

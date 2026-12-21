@@ -1,0 +1,38 @@
+ID;Grupo;Item;Quantidade_utilizada;Unidade;Compra_sugerida;Situacao;Especificacao;Observacao
+E01;Controle;NodeMCU ESP8266;1;placa;0;Existente;Placa de desenvolvimento com USB e regulador;Conferir revisão e pinagem da unidade
+E02;Controle;DHT22;1;sensor;0;Existente;Temperatura e umidade relativa;Conferir se avulso ou módulo com pull-up
+E03;Controle;Módulo de quatro relés;1;módulo;0;Existente;Bobinas 5 V e três contatos COM/NO para bombas;Conferir circuito de entrada e nível ativo
+E04;Alimentação;Fonte DC;1;fonte;0;Existente;5 V 3 A;Aceitação depende de queda de tensão e corrente de partida
+E05;Bancada;Protoboard;1;unidade;0;Existente;Para sinais e controle;Distribuição de corrente das bombas em bornes e fios próprios
+E06;Bancada;Jumpers;1;conjunto;0;Existente;Para sinais e módulos;Conferir terminais e quantidade
+C01;Sensores;Sonda capacitiva de solo;3;sensores;3 unidades;Comprar;CS12-PRO encapsulado 5 V analógico ou modelo de especificação equivalente;Uma por vaso e calibração independente. Troca de modelo exige conferir saída e alimentação
+C02;Hidráulica;Bomba submersível;3;bombas;3 unidades;Comprar;JT100 3–5 V DC ou equivalente qualificado para a altura de trabalho;Uma por vaso. Medir vazão e corrente. Acionar uma por vez
+C03;Sensores;Módulo ADS1115;1;módulo;1 unidade;Comprar;Breakout montado de quatro entradas analógicas I2C com headers;Alimentar em 3.3 V. Conferir pinagem e pull-ups
+C04;Condicionamento;Resistor 18 kΩ;6;resistores;Kit de 10;Comprar;Axial 1/4 W 1%;Dois por entrada de solo para divisão nominal por dois. Validar faixa e transientes
+C05;Acionamento;BC337;3;transistores;Kit de 5;Compra condicional;NPN TO-92 com fabricante identificado;Para interface de entrada active LOW. Conferir C/B/E e corrente de entrada do módulo
+C06;Acionamento;Resistor 1 kΩ;3;resistores;Kit de 10;Comprar;Axial 1/4 W;Resistores de base dos três BC337 candidatos
+C07;Acionamento;Resistor 10 kΩ;3;resistores;Kit de 10;Comprar;Axial 1/4 W;Entre base e emissor dos BC337 para estado desligado
+C08;Sensores;Resistor 4.7 kΩ;1;resistor;Kit de 10;Compra condicional;Axial 1/4 W;Pull-up do DHT22 para 3.3 V se ausente no módulo. Reservar mais dois para I2C se necessário
+C09;Proteção;Diodo 1N5819;3;diodos;Kit de 5 ou 10;Comprar;Schottky axial DO-41 40 V 1 A;Um em paralelo com cada motor. Dimensionamento final depende da corrente de desligamento
+C10;Filtragem;Capacitor cerâmico 100 nF;9;capacitores;Kit de 10;Comprar;Com pernas 50 V X7R preferencialmente;Três filtros ADC e três junto aos motores e três desacoplamentos de alimentação
+C11;Filtragem;Capacitor eletrolítico 470 µF;2;capacitores;2 unidades ou kit de 10;Comprar;Radial 16 V ou superior;Um no ramo das bombas e um no ramo da eletrônica. Verificar polaridade e desempenho dinâmico
+C12;Proteção;Porta-fusível com fios;1;unidade;1 unidade;Comprar;Para fusível comercial de fácil reposição;Na entrada DC antes da distribuição e instalado em região seca
+C13;Proteção;Fusível;1;unidade;Calibre após medição;Pendente de dimensionamento;Compatível com o porta-fusível;Escolher por corrente contínua e partida e capacidade dos fios. Fonte 3 A não define sozinha o calibre
+C14;Alimentação;Adaptador da saída da fonte para borne;1;unidade;1 se necessário;Compra condicional;Compatível com o plugue real e com a corrente medida;P4 5.5x2.1 mm somente se corresponder à fonte. Conferir polaridade
+M01;Montagem;Placa perfurada universal;1;placa;1 unidade;Comprar;Aproximadamente 100x150 mm com ilhas e passo 2.54 mm;Dimensão candidata para módulos e interface. Conferir espaço antes da compra
+M02;Montagem;Bornes de distribuição e ligação;1;conjunto;1 conjunto;Comprar;Mínimo oito pontos para distribuição de alimentação mais seis pontos para as três bombas;Separar ramos de potência e lógica. Corrente nominal superior ao máximo previsto
+M03;Montagem;Fio flexível para potência;4;m;4 m provisórios;Comprar;Cobre 0.5 mm² para trechos curtos;Quantidade provisória. Verificar queda de tensão e corrente de partida
+M04;Montagem;Fio para sensores e sinais;4;m;4 m provisórios;Comprar;Cobre 24–26 AWG;Quantidade provisória. Manter I2C curto dentro do gabinete
+M05;Montagem;Soquetes e barras de pinos;1;conjunto;Conforme módulos recebidos;Compra condicional;Passo 2.54 mm para NodeMCU e ADS1115;Contar pinos e conferir separação real das fileiras do NodeMCU
+M06;Montagem;Isolação e soldagem;1;conjunto;Conforme disponibilidade;Compra condicional;Solda para eletrônica e termorretrátil e abraçadeiras;Ferramentas necessárias incluem ferro de solda e multímetro
+H01;Hidráulica;Mangueira flexível;3;m;3 m provisórios;Comprar;Material apropriado para água e diâmetro interno compatível com bocal medido;Três linhas independentes. Ajustar comprimento à altura e percurso
+H02;Hidráulica;Fixadores das mangueiras;6;unidades;Kit de 10;Comprar;Abraçadeiras compatíveis com mangueira e bocal;Três fixações junto às bombas e três junto aos vasos
+H03;Hidráulica;Reservatório de água limpa;1;unidade;1 se não houver;Compra condicional;Comercial opaco com tampa aproximadamente 5 L;Acesso para limpeza e bombas cobertas durante funcionamento
+H04;Hidráulica;Vasos com drenagem;3;unidades;3 se não houver;Compra condicional;Aproximadamente 5 L cada;Substrato apropriado e calibração por espécie
+H05;Hidráulica;Bandeja e recipiente de drenagem;1;conjunto;1 conjunto se não houver;Compra condicional;Bandeja contínua e recipiente removível aproximadamente 3 L;Sem recirculação. Conferir capacidade antes de operar
+H06;Hidráulica;Contenção secundária;1;unidade;1 se não houver;Compra condicional;Bacia comercial contínua;Dimensionar pelo volume máximo que pode escapar dos recipientes e vasos
+O01;Operação autônoma;Boia de nível mínimo;1;unidade;1 unidade;Recomendado para operação autônoma;Contato seco para reservatório limpo;Contato fechado na condição permissiva. Conferir furo e vedação
+O02;Operação autônoma;Boia de nível máximo;1;unidade;1 unidade;Recomendado para operação autônoma;Contato seco para recipiente de drenagem;Contato fechado na condição permissiva. Prever margem acima da atuação
+O03;Operação autônoma;Detector de vazamento;1;conjunto;Definir após interface;Pendente de seleção;Preferir contato seco em região normalmente seca;Um quarto canal ADC está disponível mas alimentação e sequência exigem projeto
+O04;Operação autônoma;Corte independente das bombas;1;conjunto;Definir após projeto;Pendente de seleção;Temporização e intertravamento independente do comando do ESP;Tratar relé colado e comando travado. BOM executivo depende do circuito escolhido
+O05;Montagem;Gabinete seco;1;unidade;1 unidade ou impressão;Recomendado para montagem permanente;Acesso de manutenção e fixação com alívio de tração;Separação física da água e caminhos para gotejamento
