@@ -1,0 +1,21 @@
+[
+  {"id":"F01","type":"funcional","requirement":"Irrigar três vasos separadamente em substrato, com prioridade ao manjericão e uma bomba por vez.","owner":"Árbitro, FSMs, JT100 e hidráulica","tests":["V03","V04","V05","V13"]},
+  {"id":"F02","type":"funcional","requirement":"Medir e calibrar a umidade por sonda e por substrato, com contagem bruta, valor filtrado e índice relativo.","owner":"Sondas, ADS1115 e firmware","tests":["V01","V05","V13"]},
+  {"id":"F03","type":"funcional","requirement":"Medir temperatura do ar, UR e lux, calcular VPD do ar e integrar exposição em lux·h.","owner":"AHT10, BH1750 e firmware","tests":["V07","V12"]},
+  {"id":"F04","type":"funcional","requirement":"Controlar iluminação por janela, intensidade, histerese e tempos mínimos, preservando escuridão.","owner":"RTC, BH1750, firmware e acionador DC","tests":["V06","V07"]},
+  {"id":"F05","type":"funcional","requirement":"Interromper irrigação por nível baixo, nível alto, vazamento, falha de dose ou leitura inválida.","owner":"Boias, FD10, K0 e firmware","tests":["V03","V05","V08"]},
+  {"id":"F06","type":"funcional","requirement":"Expor modos e comandos manuais temporizados sob os limites locais, com confirmação.","owner":"Firmware, MQTT e dashboard","tests":["V05","V11"]},
+  {"id":"F07","type":"funcional","requirement":"Apresentar dashboard local com histórico ambiental, água, três perfis, luz, níveis, segurança e disponibilidade.","owner":"LXC Smart Garden e SQLite","tests":["V11","V12"]},
+  {"id":"F08","type":"funcional","requirement":"Notificar eventos confirmados de baixo nível e demais falhas selecionadas via OpenClaw.","owner":"Worker, fila e hook OpenClaw","tests":["V11"]},
+  {"id":"F09","type":"funcional","requirement":"Registrar doses, volume estimado, minuto ou segundo de operação, falhas e transições.","owner":"Firmware, MQTT e SQLite","tests":["V04","V05","V11"]},
+  {"id":"N01","type":"não funcional","requirement":"Operar localmente durante perda de Wi-Fi ou servidor, inclusive após reinicialização com RTC válido.","owner":"ESP32, RTC e armazenamento persistente","tests":["V05","V06","V11"]},
+  {"id":"N02","type":"não funcional","requirement":"Assegurar saídas OFF no boot e dose limitada mesmo em falha parcial do acionador.","owner":"Drivers, temporizador físico e K0","tests":["V02","V03"]},
+  {"id":"N03","type":"não funcional","requirement":"Drenar sem recirculação e conter o máximo volume liberável, com eletrônica segregada.","owner":"Tanques, calha e contenção","tests":["V04","V08"]},
+  {"id":"N04","type":"não funcional","requirement":"Manter montagem estável, modular, limpável e compatível com a K1C nas peças impressas.","owner":"Perfis, peças FDM, fixações e módulos acessíveis","tests":["V08","V09","V13"]},
+  {"id":"N05","type":"não funcional","requirement":"Entregar hardware editável e rastreável com carrier de baixa tensão e conectores identificados.","owner":"KiCad, documentação e fabricação","tests":["V10","V14"]},
+  {"id":"N06","type":"não funcional","requirement":"Operar sem nuvem obrigatória, com dashboard exclusivo e caminhos de atualização e recuperação.","owner":"LXC, firmware e documentação","tests":["V06","V11","V14"]},
+  {"id":"I01","type":"interface","requirement":"Isolar domínios 5 V e 3,3 V e preservar integridade analógica e I²C.","owner":"Proteção, front-end, alimentação e chicotes","tests":["V01","V02","V10"]},
+  {"id":"I02","type":"interface","requirement":"Conectar vasos, tanques e removíveis sem sifonagem e com acesso de manutenção.","owner":"Mangueiras, conectores, calha e CAD","tests":["V04","V08","V09"]},
+  {"id":"I03","type":"interface","requirement":"Versionar parâmetros, eventos, comandos e acks, evitando reexecução por mensagens repetidas.","owner":"Contrato MQTT e fila de alertas","tests":["V05","V11"]},
+  {"id":"I04","type":"interface","requirement":"Reservar expansão no plano de cabeamento, I²C e namespace sem instalar sensores futuros.","owner":"Carrier, CAD e contrato MQTT","tests":["V10","V14"]}
+]
