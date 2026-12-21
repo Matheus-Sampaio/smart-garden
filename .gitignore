@@ -6,3 +6,5 @@ fp-info-cache
 __pycache__/
 .env
 .env.*
+/target/
+/verification/evidence/
