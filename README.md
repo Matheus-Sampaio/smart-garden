@@ -23,12 +23,20 @@ A revisão **R03** mede 100 × 100 mm e usa componentes com terminais para solda
 
 ## Reprodução
 
-Com Node.js 24, na raiz:
+Com Node.js 24 e Rust via rustup, na raiz:
 
 ```powershell
 node tools/generate.mjs
-node --test tools/phase1.test.mjs
+node tools/verify.mjs
 ```
+
+O gerador Node atualiza o OpenSCAD e o SVG. Para gerar o BOM em Markdown a partir do JSON, use Bash ou PowerShell 7.4+:
+
+```text
+cargo run --locked -- render electronics/bom/bom.json > bom.generated.md
+```
+
+Depois de conferir o arquivo gerado, use-o para atualizar `electronics/bom/bom.md`. O comando `check` retorna erro se o Markdown divergir da fonte. A [rotina de verificação](.cursor/skills/verify-smart-garden/SKILL.md) exercita o executável e registra evidências. Os ensaios de bancada estão no [plano de verificação](verification/plan.md).
 
 Abra `mechanical/parametric/assembly.scad` no OpenSCAD. Os modos `assembly`, `exploded` e `section` servem à revisão de embalagem. Em `dimensions.json`, valores `null` identificam dimensões comerciais pendentes. As reservas de espaço ilustradas são parâmetros de projeto. O modelo e os cálculos desta fase têm uso conceitual. Fabricação depende dos gates em [Plano de verificação](verification/plan.md).
 

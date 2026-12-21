@@ -17,20 +17,6 @@ function scad({ design, measured }) {
     + Object.entries(variables).map(([key, value]) => `${key} = ${scadValue(value)};\n`).join('');
 }
 
-function bomMarkdown(items) {
-  const sections = ['Existente', 'Selecionado', 'Faltante', 'Opcional'];
-  return '# BOM preliminar\n\n'
-    + 'Gerado a partir de `bom.json`. “Selecionado” indica modelo ou especificação já escolhida e ainda a comprar. “Faltante” inclui itens a especificar e entregáveis a desenvolver. '
-    + 'Quantidades de conjuntos abrangem seus componentes internos.\n\n'
-    + sections.map((status) => {
-      const rows = items.filter((item) => item.status === status).map(
-        ({ id, area, qtd, item, referencia, cartCode, fechamento }) => `| ${id} | ${area} | ${qtd} | ${item} | ${referencia} | ${cartCode ?? '—'} | ${fechamento} |`,
-      );
-      return [`## ${status}`, '', '| ID | Área | Qtd | Item | Referência | Cód. no print | Fechamento |',
-        '|---|---|---:|---|---|---|---|', ...rows, ''].join('\n');
-    }).join('\n');
-}
-
 function conceptSvg({ design: d }) {
   const xml = [];
   const add = (value) => xml.push(value);
@@ -164,7 +150,6 @@ export function outputs() {
   return {
     'mechanical/parametric/dimensions.generated.scad': scad(dimensions),
     'mechanical/renders/concept.svg': conceptSvg(dimensions),
-    'electronics/bom/bom.md': bomMarkdown(readJson('electronics/bom/bom.json')),
   };
 }
 
