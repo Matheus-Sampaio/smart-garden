@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "topicPrefix": "smartgarden/v1/{device_id}",
+  "limits": {"commandTtlSeconds": 30,"sampleIntervalSeconds": 60,"heartbeatIntervalSeconds": 30,"staleAfterSeconds": 90},
+  "topics": [
+    {"suffix":"availability","sender":"esp32","retain":true,"qos":1,"purpose":"LWT offline e estado online com boot_id e connection_id"},
+    {"suffix":"snapshot","sender":"esp32","retain":true,"qos":1,"purpose":"Estado e qualidade mais recentes, com timestamp e boot_id"},
+    {"suffix":"event","sender":"esp32","retain":false,"qos":1,"purpose":"Transições e doses; replay com o mesmo event_id"},
+    {"suffix":"event/receipt","sender":"lxc","retain":false,"qos":1,"purpose":"Confirma persistência na base do LXC pelo event_id"},
+    {"suffix":"config/set","sender":"lxc","retain":false,"qos":1,"purpose":"Aplicação atômica com base_revision, IDs de boot/conexão, ID de solicitação e TTL"},
+    {"suffix":"config/state","sender":"esp32","retain":true,"qos":1,"purpose":"Revisão vigente, qualidade e motivo da última resposta"},
+    {"suffix":"command","sender":"lxc","retain":false,"qos":1,"purpose":"Ação única com TTL, IDs de boot/conexão e command_id"},
+    {"suffix":"command/result","sender":"esp32","retain":false,"qos":1,"purpose":"Aceito, rejeitado, concluído ou abortado, por command_id"}
+  ],
+  "eventCodes": ["WATER_LOW","DRAIN_HIGH","LEAK","PUMP_FAULT","SOIL_FAULT","CLOCK_INVALID","NO_RESPONSE_TO_WATER","DOSE","LIGHT_CHANGE","BOOT","EVENT_GAP"],
+  "eventExample": {
+    "v":1,"event_id":"sg01:b000041:00019","boot_id":"b000041","seq":19,
+    "occurred_at":"2026-12-01T12:00:00Z","uptime_ms":96000,"code":"WATER_LOW",
+    "transition":"raised","data":{"irrigation_inhibited":true}
+  },
+  "snapshotFields": {
+    "metadata":["v","device_id","boot_id","seq","occurred_at nullable UTC","uptime_ms","clock_valid","config_revision","fault_codes"],
+    "environment":["temp_c","rh_pct","air_vpd_kpa","lux","lux_hours_today","light_on","light_seconds_today","quality"],
+    "plant":["id","soil_counts","soil_adc_v","soil_filtered_v","moisture_index","quality","mode","fsm_state","pump_on","pump_seconds_today","estimated_ml_today"],
+    "hydraulics":["clean_permissive","drain_permissive","leak_status","pump_power_permissive"]
+  },
+  "commandExample": {
+    "v":1,"command_id":"cmd-0099","target_boot_id":"b000041","target_connection_id":"259abc2e13cf44bc86283349a534c637",
+    "issued_at":"2026-12-01T12:01:00Z","expires_at":"2026-12-01T12:01:30Z",
+    "kind":"dose","params":{"plant_id":"basil","duration_ms":1200}
+  }
+}

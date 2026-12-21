@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="875" viewBox="0 0 1280 875" role="img" aria-labelledby="title desc">
+<title id="title">Smart Garden V1.0 · conceito industrial</title>
+<desc id="desc">Três vasos sobre uma base modular clara, com barra de luz e colunas traseiras. À direita, elevação técnica de serviço com reservatórios, eletrônica e contenção.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f3f4ec"/><stop offset="1" stop-color="#e3e8da"/></linearGradient>
+  <linearGradient id="front" x2="0" y2="1"><stop stop-color="#f1efe6"/><stop offset="1" stop-color="#d2d4c4"/></linearGradient>
+  <linearGradient id="pot"><stop stop-color="#e8e8da"/><stop offset=".5" stop-color="#f7f5ed"/><stop offset="1" stop-color="#c2ccba"/></linearGradient>
+  <filter id="shadow"><feGaussianBlur stdDeviation="17"/></filter>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M0,0 L7,3.5 L0,7 z" fill="#64736a"/></marker>
+</defs>
+<rect width="1280" height="875" fill="url(#bg)"/>
+<rect x="44" y="164" width="856" height="670" rx="26" fill="#eef0e7"/>
+<rect x="923" y="164" width="313" height="670" rx="26" fill="#f8f8f0"/>
+<g font-family="Arial, sans-serif" fill="#263d34">
+<text x="56" y="65" font-size="19" letter-spacing="2">SMART GARDEN V1.0</text>
+<text x="52" y="124" font-size="53" font-weight="700">Horta de bancada</text>
+<text x="945" y="107" font-size="20" fill="#4d6458">Conceito industrial · Fase 1</text>
+</g>
+<g transform="translate(45 100) scale(.88)">
+<ellipse cx="506" cy="733" rx="352" ry="47" fill="#839483" opacity=".44" filter="url(#shadow)"/>
+<polygon points="301.76,85.04 314.36,87.2 318.68,86.4 325.52,80.64 324.24,78.88 311.64,76.72 307.32,77.52 300.48,83.28" fill="#53675b" />
+<polygon points="318.68,86.4 325.52,80.64 325.52,580.6 318.68,586.36" fill="#283d34" />
+<polygon points="301.76,85.04 314.36,87.2 314.36,587.16 301.76,585" fill="#40554b" />
+<polygon points="301.76,85.04 300.48,83.28 300.48,583.24 301.76,585" fill="#40554b" />
+<polygon points="314.36,87.2 318.68,86.4 318.68,586.36 314.36,587.16" fill="#283d34" />
+<polygon points="255.08,210.64 269.08,213.04 272.32,212.44 323.24,169.56 322.28,168.24 308.28,165.84 305.04,166.44 254.12,209.32" fill="#53675b" />
+<polygon points="272.32,212.44 323.24,169.56 323.24,178.84 272.32,221.72" fill="#283d34" />
+<polygon points="255.08,210.64 269.08,213.04 269.08,222.32 255.08,219.92" fill="#40554b" />
+<polygon points="255.08,210.64 254.12,209.32 254.12,218.6 255.08,219.92" fill="#40554b" />
+<polygon points="269.08,213.04 272.32,212.44 272.32,221.72 269.08,222.32" fill="#283d34" />
+<polygon points="808.56,171.92 821.16,174.08 825.48,173.28 832.32,167.52 831.04,165.76 818.44,163.6 814.12,164.4 807.28,170.16" fill="#53675b" />
+<polygon points="825.48,173.28 832.32,167.52 832.32,667.48 825.48,673.24" fill="#283d34" />
+<polygon points="808.56,171.92 821.16,174.08 821.16,674.04 808.56,671.88" fill="#40554b" />
+<polygon points="808.56,171.92 807.28,170.16 807.28,670.12 808.56,671.88" fill="#40554b" />
+<polygon points="821.16,174.08 825.48,173.28 825.48,673.24 821.16,674.04" fill="#283d34" />
+<polygon points="761.88,297.52 775.88,299.92 779.12,299.32 830.04,256.44 829.08,255.12 815.08,252.72 811.84,253.32 760.92,296.2" fill="#53675b" />
+<polygon points="779.12,299.32 830.04,256.44 830.04,265.72 779.12,308.6" fill="#283d34" />
+<polygon points="761.88,297.52 775.88,299.92 775.88,309.2 761.88,306.8" fill="#40554b" />
+<polygon points="761.88,297.52 760.92,296.2 760.92,305.48 761.88,306.8" fill="#40554b" />
+<polygon points="775.88,299.92 779.12,299.32 779.12,308.6 775.88,309.2" fill="#283d34" />
+<polygon points="210.94,666.12 232.64,669.84 236.96,669.04 244.18,662.96 242.9,661.2 221.2,657.48 216.88,658.28 209.66,664.36" fill="#4b6355" />
+<polygon points="236.96,669.04 244.18,662.96 244.18,680.36 236.96,686.44" fill="#263e33" />
+<polygon points="210.94,666.12 232.64,669.84 232.64,687.24 210.94,683.52" fill="#354e41" />
+<polygon points="210.94,666.12 209.66,664.36 209.66,681.76 210.94,683.52" fill="#354e41" />
+<polygon points="232.64,669.84 236.96,669.04 236.96,686.44 232.64,687.24" fill="#263e33" />
+<polygon points="708.64,751.44 730.34,755.16 734.66,754.36 741.88,748.28 740.6,746.52 718.9,742.8 714.58,743.6 707.36,749.68" fill="#4b6355" />
+<polygon points="734.66,754.36 741.88,748.28 741.88,765.68 734.66,771.76" fill="#263e33" />
+<polygon points="708.64,751.44 730.34,755.16 730.34,772.56 708.64,768.84" fill="#354e41" />
+<polygon points="708.64,751.44 707.36,749.68 707.36,767.08 708.64,768.84" fill="#354e41" />
+<polygon points="730.34,755.16 734.66,754.36 734.66,771.76 730.34,772.56" fill="#263e33" />
+<polygon points="193.3,550.92 726.7,642.36 747.22,638.56 846.78,554.72 840.7,546.36 307.3,454.92 286.78,458.72 187.22,542.56" fill="#8b9e87" />
+<polygon points="747.22,638.56 846.78,554.72 846.78,682.9 747.22,766.74" fill="#b9c6b5" />
+<polygon points="193.3,550.92 726.7,642.36 726.7,770.54 193.3,679.1" fill="#d6dccd" />
+<polygon points="193.3,550.92 187.22,542.56 187.22,670.74 193.3,679.1" fill="#d6dccd" />
+<polygon points="726.7,642.36 747.22,638.56 747.22,766.74 726.7,770.54" fill="#b9c6b5" />
+<polygon points="189.89,566.57 320.44,588.95 322.32,588.6 323.65,587.48 323.09,586.71 192.55,564.33 190.66,564.68 189.33,565.8" fill="#fcfaf0" />
+<polygon points="322.32,588.6 323.65,587.48 323.65,688.98 322.32,690.1" fill="#a9b4a0" />
+<polygon points="189.89,566.57 320.44,588.95 320.44,690.45 189.89,668.07" fill="url(#front)" />
+<polygon points="189.89,566.57 189.33,565.8 189.33,667.3 189.89,668.07" fill="url(#front)" />
+<polygon points="320.44,588.95 322.32,588.6 322.32,690.1 320.44,690.45" fill="#a9b4a0" />
+<polygon points="237.28,591.32 272.28,597.32 272.28,600.22 237.28,594.22" fill="#aab6a2" />
+<polygon points="325.69,589.85 456.24,612.23 458.12,611.88 459.45,610.76 458.89,609.99 328.34,587.61 326.46,587.96 325.13,589.08" fill="#fcfaf0" />
+<polygon points="458.12,611.88 459.45,610.76 459.45,712.26 458.12,713.38" fill="#a9b4a0" />
+<polygon points="325.69,589.85 456.24,612.23 456.24,713.73 325.69,691.35" fill="url(#front)" />
+<polygon points="325.69,589.85 325.13,589.08 325.13,690.58 325.69,691.35" fill="url(#front)" />
+<polygon points="456.24,612.23 458.12,611.88 458.12,713.38 456.24,713.73" fill="#a9b4a0" />
+<polygon points="373.08,614.6 408.08,620.6 408.08,623.5 373.08,617.5" fill="#aab6a2" />
+<polygon points="461.49,613.13 592.03,635.51 593.92,635.16 595.25,634.04 594.69,633.27 464.14,610.89 462.25,611.24 460.92,612.36" fill="#fcfaf0" />
+<polygon points="593.92,635.16 595.25,634.04 595.25,735.54 593.92,736.66" fill="#a9b4a0" />
+<polygon points="461.49,613.13 592.03,635.51 592.03,737.01 461.49,714.63" fill="url(#front)" />
+<polygon points="461.49,613.13 460.92,612.36 460.92,713.86 461.49,714.63" fill="url(#front)" />
+<polygon points="592.03,635.51 593.92,635.16 593.92,736.66 592.03,737.01" fill="#a9b4a0" />
+<polygon points="508.88,637.88 543.88,643.88 543.88,646.78 508.88,640.78" fill="#aab6a2" />
+<polygon points="597.28,636.41 727.83,658.79 729.72,658.44 731.05,657.32 730.49,656.55 599.94,634.17 598.06,634.52 596.73,635.64" fill="#fcfaf0" />
+<polygon points="729.72,658.44 731.05,657.32 731.05,758.82 729.72,759.94" fill="#a9b4a0" />
+<polygon points="597.28,636.41 727.83,658.79 727.83,760.29 597.28,737.91" fill="url(#front)" />
+<polygon points="597.28,636.41 596.73,635.64 596.73,737.14 597.28,737.91" fill="url(#front)" />
+<polygon points="727.83,658.79 729.72,658.44 729.72,759.94 727.83,760.29" fill="#a9b4a0" />
+<polygon points="644.68,661.16 679.68,667.16 679.68,670.06 644.68,664.06" fill="#aab6a2" />
+<path d="M246.40500000000003 409.68 L255.72000000000003 518.72 Q333.48 553.72 411.24 518.72 L420.555 409.68Z" fill="url(#pot)"/>
+<ellipse cx="333.48" cy="409.68" rx="87.075" ry="27" fill="#f8f6ed"/><ellipse cx="333.48" cy="409.68" rx="81.075" ry="21" fill="#3d3327"/>
+<path d="M321.98 415.68 Q316.23 367.68 264.48 342.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="264.48" cy="342.68" rx="20" ry="31" transform="rotate(-49.28571428571429 264.48 342.68)" fill="#285940"/>
+<path d="M325.81333333333333 415.68 Q321.98 344.68 287.48 319.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="287.48" cy="319.68" rx="20" ry="31" transform="rotate(-32.85714285714286 287.48 319.68)" fill="#48834f"/>
+<path d="M329.81333333333333 415.68 Q327.98 318.68 311.48 293.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="311.48" cy="293.68" rx="20" ry="31" transform="rotate(-15.714285714285715 311.48 293.68)" fill="#65965b"/>
+<path d="M333.31333333333333 415.68 Q333.23 303.68 332.48 278.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="332.48" cy="278.68" rx="20" ry="31" transform="rotate(-0.7142857142857143 332.48 278.68)" fill="#386f48"/>
+<path d="M336.1466666666667 415.68 Q337.48 316.68 349.48 291.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="349.48" cy="291.68" rx="20" ry="31" transform="rotate(11.428571428571429 349.48 291.68)" fill="#285940"/>
+<path d="M340.6466666666667 415.68 Q344.23 335.68 376.48 310.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="376.48" cy="310.68" rx="20" ry="31" transform="rotate(30.714285714285715 376.48 310.68)" fill="#48834f"/>
+<path d="M343.98 415.68 Q349.23 363.68 396.48 338.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="396.48" cy="338.68" rx="20" ry="31" transform="rotate(45 396.48 338.68)" fill="#65965b"/>
+<path d="M325.31333333333333 415.68 Q321.23 396.68 284.48 371.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="284.48" cy="371.68" rx="20" ry="31" transform="rotate(-35 284.48 371.68)" fill="#386f48"/>
+<path d="M342.31333333333333 415.68 Q346.73 392.68 386.48 367.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="386.48" cy="367.68" rx="20" ry="31" transform="rotate(37.85714285714286 386.48 367.68)" fill="#285940"/>
+<path d="M336.6466666666667 415.68 Q338.23 373.68 352.48 348.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="352.48" cy="348.68" rx="20" ry="31" transform="rotate(13.571428571428573 352.48 348.68)" fill="#48834f"/>
+<path d="M332.81333333333333 415.68 Q332.48 350.68 329.48 325.68" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="329.48" cy="325.68" rx="20" ry="31" transform="rotate(-2.857142857142857 329.48 325.68)" fill="#65965b"/>
+<path d="M428.40500000000003 440.88 L437.72 549.92 Q515.48 584.92 593.24 549.92 L602.5550000000001 440.88Z" fill="url(#pot)"/>
+<ellipse cx="515.48" cy="440.88" rx="87.075" ry="27" fill="#f8f6ed"/><ellipse cx="515.48" cy="440.88" rx="81.075" ry="21" fill="#3d3327"/>
+<path d="M505.48 446.88 Q500.48 420.88 455.48 395.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="455.48" cy="395.88" rx="12" ry="16" transform="rotate(-42.85714285714286 455.48 395.88)" fill="#365a43"/>
+<path d="M508.98 446.88 Q505.73 396.88 476.48 371.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="476.48" cy="371.88" rx="12" ry="16" transform="rotate(-27.857142857142858 476.48 371.88)" fill="#54795b"/>
+<path d="M512.98 446.88 Q511.73 380.88 500.48 355.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="500.48" cy="355.88" rx="12" ry="16" transform="rotate(-10.714285714285715 500.48 355.88)" fill="#759368"/>
+<path d="M516.98 446.88 Q517.73 388.88 524.48 363.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="524.48" cy="363.88" rx="12" ry="16" transform="rotate(6.428571428571429 524.48 363.88)" fill="#68865b"/>
+<path d="M521.3133333333334 446.88 Q524.23 383.88 550.48 358.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="550.48" cy="358.88" rx="12" ry="16" transform="rotate(25 550.48 358.88)" fill="#365a43"/>
+<path d="M523.3133333333334 446.88 Q527.23 405.88 562.48 380.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="562.48" cy="380.88" rx="12" ry="16" transform="rotate(33.57142857142858 562.48 380.88)" fill="#54795b"/>
+<path d="M524.8133333333334 446.88 Q529.48 434.88 571.48 409.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="571.48" cy="409.88" rx="12" ry="16" transform="rotate(40 571.48 409.88)" fill="#759368"/>
+<path d="M510.1466666666667 446.88 Q507.48 436.88 483.48 411.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="483.48" cy="411.88" rx="12" ry="16" transform="rotate(-22.857142857142858 483.48 411.88)" fill="#68865b"/>
+<path d="M504.81333333333333 446.88 Q499.48 438.88 451.48 413.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="451.48" cy="413.88" rx="12" ry="16" transform="rotate(-45.714285714285715 451.48 413.88)" fill="#365a43"/>
+<path d="M518.8133333333334 446.88 Q520.48 417.88 535.48 392.88" fill="none" stroke="#3c6649" stroke-width="2"/>
+<ellipse cx="535.48" cy="392.88" rx="12" ry="16" transform="rotate(14.285714285714286 535.48 392.88)" fill="#54795b"/>
+<path d="M610.405 472.08 L619.72 581.12 Q697.48 616.12 775.24 581.12 L784.5550000000001 472.08Z" fill="url(#pot)"/>
+<ellipse cx="697.48" cy="472.08" rx="87.075" ry="27" fill="#f8f6ed"/><ellipse cx="697.48" cy="472.08" rx="81.075" ry="21" fill="#3d3327"/>
+<path d="M685.73 481.08 Q673.98 418.08 650.48 369.08 Q662.48 411.08 692.73 482.08Z" fill="#285743"/>
+<path d="M688.98 481.08 Q680.48 397.08 663.48 348.08 Q675.48 390.08 695.98 482.08Z" fill="#3f7359"/>
+<path d="M691.73 481.08 Q685.98 378.08 674.48 329.08 Q686.48 371.08 698.73 482.08Z" fill="#638965"/>
+<path d="M694.48 481.08 Q691.48 418.08 685.48 369.08 Q697.48 411.08 701.48 482.08Z" fill="#50815a"/>
+<path d="M697.48 481.08 Q697.48 371.08 697.48 322.08 Q709.48 364.08 704.48 482.08Z" fill="#285743"/>
+<path d="M699.98 481.08 Q702.48 399.08 707.48 350.08 Q719.48 392.08 706.98 482.08Z" fill="#3f7359"/>
+<path d="M702.73 481.08 Q707.98 370.08 718.48 321.08 Q730.48 363.08 709.73 482.08Z" fill="#638965"/>
+<path d="M704.73 481.08 Q711.98 415.08 726.48 366.08 Q738.48 408.08 711.73 482.08Z" fill="#50815a"/>
+<path d="M708.98 481.08 Q720.48 401.08 743.48 352.08 Q755.48 394.08 715.98 482.08Z" fill="#285743"/>
+<path d="M711.48 481.08 Q725.48 440.08 753.48 391.08 Q765.48 433.08 718.48 482.08Z" fill="#3f7359"/>
+<path d="M681.73 481.08 Q665.98 441.08 634.48 392.08 Q646.48 434.08 688.73 482.08Z" fill="#638965"/>
+<polygon points="244.28,234.82 752.48,321.94 761.12,320.34 790,296.02 787.44,292.5 279.24,205.38 270.6,206.98 241.72,231.3" fill="#fff8c8" />
+<polygon points="761.12,320.34 790,296.02 790,298.34 761.12,322.66" fill="#e9e1a0" />
+<polygon points="244.28,234.82 752.48,321.94 752.48,324.26 244.28,237.14" fill="#f5edb2" />
+<polygon points="244.28,234.82 241.72,231.3 241.72,233.62 244.28,237.14" fill="#f5edb2" />
+<polygon points="752.48,321.94 761.12,320.34 761.12,322.66 752.48,324.26" fill="#e9e1a0" />
+<polygon points="240.92,222.44 750.52,309.8 762.4,307.6 793.56,281.36 790.04,276.52 280.44,189.16 268.56,191.36 237.4,217.6" fill="#4b6355" />
+<polygon points="762.4,307.6 793.56,281.36 793.56,296.44 762.4,322.68" fill="#263e33" />
+<polygon points="240.92,222.44 750.52,309.8 750.52,324.88 240.92,237.52" fill="#354e41" />
+<polygon points="240.92,222.44 237.4,217.6 237.4,232.68 240.92,237.52" fill="#354e41" />
+<polygon points="750.52,309.8 762.4,307.6 762.4,322.68 750.52,324.88" fill="#263e33" />
+</g>
+<g font-family="Arial, sans-serif" fill="#263d34">
+<text x="950" y="209" font-size="23" font-weight="700">Vista de serviço</text>
+<text x="950" y="235" font-size="15" fill="#566a5d">Elevação com frente aberta</text>
+<rect x="961" y="439.92" width="231.99999999999997" height="70.17999999999999" rx="3" fill="#dce3d5"/>
+<rect x="968.25" y="252" width="7.539999999999999" height="190.82" rx="3" fill="#9baea0"/>
+<rect x="1178.21" y="252" width="7.539999999999999" height="190.82" rx="3" fill="#9baea0"/>
+<rect x="961" y="326.53" width="231.99999999999997" height="0.8699999999999999" rx="3" fill="#98ac9e"/>
+<rect x="961" y="252.29000000000002" width="231.99999999999997" height="0.8699999999999999" rx="3" fill="#98ac9e"/>
+<rect x="968.25" y="292.6" width="217.49999999999997" height="7.539999999999999" rx="3" fill="#324e41"/>
+<rect x="970.425" y="388.3" width="62.349999999999994" height="54.519999999999996" rx="3" fill="#c5d1bb"/>
+<rect x="1045.825" y="388.3" width="62.349999999999994" height="54.519999999999996" rx="3" fill="#c5d1bb"/>
+<rect x="1121.225" y="388.3" width="62.349999999999994" height="54.519999999999996" rx="3" fill="#c5d1bb"/>
+<rect x="972.6" y="449.78" width="75.39999999999999" height="36.54" rx="3" fill="#4b889b"/>
+<rect x="1054.09" y="449.78" width="66.69999999999999" height="36.54" rx="3" fill="#9b854e"/>
+<rect x="1129.78" y="450.36" width="48.72" height="32.769999999999996" rx="3" fill="#556c5f"/>
+<rect x="965.93" y="490.96" width="214.89" height="17.98" rx="3" fill="#a1bcbb"/>
+<line x1="961" y1="546" x2="1193" y2="546" stroke="#64736a" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="1077" y="569" text-anchor="middle" font-size="15">800 × 300 mm de base</text>
+<text x="950" y="603" font-size="15">Barra ajustável: 650–900 mm</text>
+<rect x="950" y="633" width="17" height="17" rx="4" fill="#4b889b"/><text x="978" y="646" font-size="16">Água limpa · ~5 L</text>
+<rect x="950" y="667" width="17" height="17" rx="4" fill="#9b854e"/><text x="978" y="680" font-size="16">Drenagem · ~3 L</text>
+<rect x="950" y="701" width="17" height="17" rx="4" fill="#556c5f"/><text x="978" y="714" font-size="16">Gabinete seco</text>
+<rect x="950" y="735" width="17" height="17" rx="4" fill="#a1bcbb"/><text x="978" y="748" font-size="16">Contenção secundária</text>
+<text x="72" y="804" font-size="17" fill="#425a4d">Manjericão basilicão · Orégano · Cebolinha</text>
+<text x="950" y="801" font-size="13" fill="#566a5d">Reservas dimensionais preliminares</text></g></svg>
