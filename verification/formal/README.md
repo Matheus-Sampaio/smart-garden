@@ -10,4 +10,8 @@ Use Java 21, Node.js 24 e o executável [TLC 1.8.0](https://github.com/tlaplus/t
 node tools/verify-irrigation.mjs /caminho/tla2tools.jar
 ```
 
-O relatório fica em `verification/evidence/tlc.txt`. O modelo abstrai relógio, sensores, concorrência de interrupções, duração da dose, desgaste físico, prioridade, reinício diário e falhas de persistência. A conclusão vale para o modelo finito e suas transições atômicas. Para o firmware, ainda são necessários testes de conformidade com o modelo e ensaios de bancada.
+O script também compila e executa um explorador que chama a API pública do árbitro Rust. Ele compara o estado inicial, o conjunto de estados alcançáveis e as transições rotuladas dos dois grafos. A comparação exclui transições que mantêm o mesmo estado e falha se existir uma transição presente em apenas um dos lados. O explorador também confere que eventos rejeitados deixam o árbitro intacto.
+
+As evidências ficam em `verification/evidence/`: relatório do TLC, grafo DOT do modelo, grafo TSV de Rust e resumo em `irrigation-conformance.txt`.
+
+O modelo abstrai relógio, sensores, concorrência de interrupções, duração da dose, desgaste físico, prioridade, reinício diário e falhas de persistência. O evento `Restart` representa um reinício lógico e preserva o débito em memória. O firmware ainda precisa persistir esse débito antes de ligar uma bomba, carregar o registro na inicialização e testar as saídas e os intertravamentos em bancada.

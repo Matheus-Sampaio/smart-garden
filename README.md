@@ -38,6 +38,8 @@ cargo run --locked -- render electronics/bom/bom.json > bom.generated.md
 
 Depois de conferir o arquivo gerado, use-o para atualizar `electronics/bom/bom.md`. O comando `check` retorna erro se o Markdown divergir da fonte. A [rotina de verificação](.cursor/skills/verify-smart-garden/SKILL.md) exercita o executável e registra evidências. Os ensaios de bancada estão no [plano de verificação](verification/plan.md).
 
+O [árbitro de irrigação](crates/irrigation/) é um núcleo Rust `no_std` que pode ser testado no PC. A [verificação de conformidade](verification/formal/README.md) compara as transições da implementação com o modelo TLA+.
+
 Abra `mechanical/parametric/assembly.scad` no OpenSCAD. Os modos `assembly`, `exploded` e `section` servem à revisão de embalagem. Em `dimensions.json`, valores `null` identificam dimensões comerciais pendentes. As reservas de espaço ilustradas são parâmetros de projeto. O modelo e os cálculos desta fase têm uso conceitual. Fabricação depende dos gates em [Plano de verificação](verification/plan.md).
 
 A imagem PNG é uma exportação de `concept.svg`. Para atualizá-la, exportar o SVG a 1280 × 875 px após regenerar os arquivos derivados.

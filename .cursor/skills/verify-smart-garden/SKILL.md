@@ -1,6 +1,6 @@
 ---
 name: verify-smart-garden
-description: Execute a CLI do BOM e capture evidência de paridade e rejeição de entradas inválidas no Smart Garden.
+description: Execute a CLI do BOM e verifique o árbitro de irrigação Rust contra o modelo TLA+ do Smart Garden.
 ---
 
 # Verificar o Smart Garden
@@ -27,4 +27,4 @@ O script remove os arquivos temporários que criou e conserva a evidência. Cada
 
 ## Helpers
 
-Use `node tools/verify.mjs` para repetir os mesmos passos com a CLI e os testes de engenharia. Para mudanças no árbitro, rode também `node tools/verify-irrigation.mjs CAMINHO_DO_TLA2TOOLS.jar` conforme o [modelo formal](../../../verification/formal/README.md). O resultado do TLC é gravado em `verification/evidence/tlc.txt`. Atualize a skill e o mapa junto com cada mudança no comportamento exposto.
+Use `node tools/verify.mjs` para repetir os mesmos passos com a CLI e os testes de engenharia. Para mudanças no árbitro, rode também `node tools/verify-irrigation.mjs CAMINHO_DO_TLA2TOOLS.jar` conforme o [modelo formal](../../../verification/formal/README.md). Confira os grafos e o resumo em `verification/evidence/`. Atualize a skill e o mapa junto com cada mudança no comportamento exposto.
