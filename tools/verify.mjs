@@ -27,6 +27,7 @@ function bom(args, expectedStatus) {
 
 try {
   run('cargo', ['fmt', '--all', '--check']);
+  run('cargo', ['fmt', '--manifest-path', 'firmware/esp32s3/Cargo.toml', '--check']);
   run('cargo', ['clippy', '--locked', '--workspace', '--all-targets', '--', '-D', 'warnings']);
   run('cargo', ['test', '--locked', '--workspace']);
   run(process.execPath, ['--test', 'tools/phase1.test.mjs', 'electronics/kicad/carrier-quote/quote.test.mjs']);
