@@ -117,7 +117,15 @@ fn pulse(session: &mut Session, inputs: &Inputs) -> Result<(), String> {
         saw_feedback |= feedback;
         thread::sleep(POLL);
     }
-    apply(session, Event::Finish)
+    apply(session, Event::Finish)?;
+    let released = Instant::now();
+    while inputs.feedback.is_high() {
+        if released.elapsed() >= FEEDBACK_GRACE {
+            return stop_for_fault(session, "K0 feedback stayed high after cutoff");
+        }
+        thread::sleep(POLL);
+    }
+    Ok(())
 }
 
 fn handle(command: &str, session: &mut Session, inputs: &Inputs) -> Result<(), String> {
