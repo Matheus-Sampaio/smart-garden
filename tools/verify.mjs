@@ -4,6 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { verifyReboot } from './verify-reboot.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const evidence = join(root, 'verification', 'evidence');
@@ -12,9 +13,9 @@ const source = join(root, 'electronics', 'bom', 'bom.json');
 const markdown = join(root, 'electronics', 'bom', 'bom.md');
 const records = [];
 
-function run(program, args, expectedStatus = 0) {
-  const result = spawnSync(program, args, { cwd: root, encoding: 'utf8', windowsHide: true });
-  records.push({ program, args, status: result.status, stdout: result.stdout, stderr: result.stderr, error: result.error?.message });
+function run(program, args, expectedStatus = 0, input) {
+  const result = spawnSync(program, args, { cwd: root, encoding: 'utf8', windowsHide: true, input });
+  records.push({ program, args, input, status: result.status, stdout: result.stdout, stderr: result.stderr, error: result.error?.message });
   if (result.error) throw result.error;
   assert.equal(result.status, expectedStatus, `${program} ${args.join(' ')}\n${result.stderr}`);
   return result;
@@ -48,6 +49,7 @@ try {
   writeFileSync(invalid, JSON.stringify([{ ...items[0], qtd: 0 }]));
   assert.equal(bom(['render', invalid], 1).stdout, '');
   console.log('Smart Garden: BOM reproduzido; BOM divergente e entradas inválidas rejeitados.');
+  verifyReboot(run, scratch);
 } finally {
   try {
     mkdirSync(evidence, { recursive: true });
