@@ -10,7 +10,7 @@ Compile o [firmware de bancada](../../../../firmware/esp32s3/README.md) e abra s
 
 ## Driving it with the bench fixture
 
-Execute os casos B01 a B08 e guarde a saída serial e as capturas acompanhadas da revisão física e do commit. Confirme níveis de comando, realimentação e tensão real da carga.
+Execute os casos B01 a B08 e guarde a saída serial e as capturas acompanhadas da revisão física, do commit e do hash SHA-256 do ELF gravado. Compare os contadores e as recusas de comando antes e depois do reset. Confirme níveis de comando, realimentação e tensão real da carga.
 
 ## Gotchas
 
