@@ -9,12 +9,39 @@ pub struct Record {
 }
 
 impl Record {
+    pub const ENCODED_LEN: usize = 13;
+
     /// Provision only when commissioning new storage, never as a boot fallback.
     pub const INITIAL: Self = Self {
         charged: 0,
         starts: 0,
         locked: true,
     };
+
+    pub fn encode(self) -> [u8; Self::ENCODED_LEN] {
+        let mut bytes = [0; Self::ENCODED_LEN];
+        bytes[..4].copy_from_slice(b"SGR\x01");
+        bytes[4..8].copy_from_slice(&self.charged.to_le_bytes());
+        bytes[8..12].copy_from_slice(&self.starts.to_le_bytes());
+        bytes[12] = u8::from(self.locked);
+        bytes
+    }
+
+    pub fn decode(bytes: &[u8]) -> Option<Self> {
+        let [b'S', b'G', b'R', 1, c0, c1, c2, c3, s0, s1, s2, s3, latch] = *bytes else {
+            return None;
+        };
+        let charged = u32::from_le_bytes([c0, c1, c2, c3]);
+        let starts = u32::from_le_bytes([s0, s1, s2, s3]);
+        if starts > charged || latch > 1 {
+            return None;
+        }
+        Some(Self {
+            charged,
+            starts,
+            locked: latch == 1,
+        })
+    }
 }
 
 pub trait Store {

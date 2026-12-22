@@ -1,5 +1,6 @@
 #![no_std]
 
+pub mod bench;
 pub mod persistence;
 
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
