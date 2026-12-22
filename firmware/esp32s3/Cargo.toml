@@ -1,0 +1,23 @@
+[package]
+name = "smart-garden-esp32s3-bench"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+esp-idf-svc = "=0.52.0"
+garden-irrigation = { path = "../../crates/irrigation" }
+
+[build-dependencies]
+embuild = { version = "0.33", features = ["espidf"] }
+
+[package.metadata.esp-idf-sys]
+esp_idf_version = "v5.4.4"
+
+[profile.release]
+opt-level = "s"
+
+[lints.rust]
+unsafe_code = "forbid"
