@@ -1,5 +1,7 @@
 #![no_std]
 
+pub mod persistence;
+
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub enum Plant {
     Basil,
