@@ -1,6 +1,6 @@
 ---
 name: verify-smart-garden
-description: Execute a CLI do BOM e verifique o árbitro de irrigação Rust contra o modelo TLA+ do Smart Garden.
+description: Execute a CLI do BOM, confira o árbitro Rust contra TLA+ e teste a persistência do Smart Garden em processos separados.
 ---
 
 # Verificar o Smart Garden
