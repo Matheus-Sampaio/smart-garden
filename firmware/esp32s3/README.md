@@ -12,4 +12,6 @@ Instale a toolchain Xtensa 1.100.0.0 com [espup](https://github.com/esp-rs/espup
 cargo +esp build --locked --release
 ```
 
+Se usar um ambiente ESP-IDF ativado, use a versão 5.4.4 e mantenha o GCC que acompanha o SDK antes do GCC do espup no PATH. O espup fornece aqui a toolchain Rust e as bibliotecas Clang.
+
 O executável ELF fica em `target/xtensa-esp32s3-espidf/release/smart-garden-esp32s3-bench` quando se usa o diretório padrão. O procedimento de flash e as capturas estão no [plano de bancada](../../verification/esp32s3-bench.md).

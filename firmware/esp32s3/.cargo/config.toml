@@ -1,6 +1,9 @@
 [build]
 target = "xtensa-esp32s3-espidf"
 
+[env]
+ESP_IDF_VERSION = "v5.4.4"
+
 [target.xtensa-esp32s3-espidf]
 linker = "ldproxy"
 rustflags = ["--cfg", "espidf_time64"]
