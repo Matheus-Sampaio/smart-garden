@@ -28,3 +28,19 @@ jobs:
           curl --fail --silent --show-error --location --output "$jar" https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar
           echo "b6cd3c359d6b9f5ee8af6699fb8e0e87606cbbff644954fbe79fd8f4b68da6f7  $jar" | sha256sum --check
           node tools/verify-irrigation.mjs "$jar"
+  esp32s3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: esp-rs/xtensa-toolchain@v1
+        with:
+          buildtargets: esp32s3
+          version: "1.100.0.0"
+          ldproxy: true
+          override: false
+      - name: Build ESP32-S3 bench firmware
+        working-directory: firmware/esp32s3
+        run: cargo +esp build --release --locked
