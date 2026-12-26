@@ -10,7 +10,7 @@ Inicialize um diário descartável com `cargo run --locked -p garden-irrigation 
 
 ## Driving it with the verification script
 
-Rode `node tools/verify.mjs`. A rotina inicia processos separados, injeta falhas antes da escrita, no meio da escrita e depois da sincronização, e confere o diário e as saídas observáveis. O relatório `verification/evidence/verification.json` contém a entrada e a saída de cada processo. A rotina limpa os diários descartáveis.
+Rode `node tools/verify.mjs`. A rotina inicia processos separados, injeta falhas antes da escrita, no meio da escrita e depois da sincronização, e confere o diário e as saídas observáveis. Também esgota o saldo do simulador com três reservas separadas por reinícios e confirma que nenhuma é retomada, que uma quarta reserva é recusada e que a bomba permanece desligada. O relatório `verification/evidence/verification.json` contém a entrada e a saída de cada processo. A rotina limpa os diários descartáveis.
 
 ## Gotchas
 
