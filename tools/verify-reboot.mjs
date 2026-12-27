@@ -79,6 +79,39 @@ export function verifyReboot(run, scratch) {
   firstBoot(afterAmbiguous, 1, 0);
   requireOff(afterAmbiguous);
 
+  for (const failure of ['before', 'torn', 'after']) {
+    const journal = init(`start-write-${failure}`);
+    const attempt = launch(journal, `safe\nack\nreserve basil\nfail ${failure}\nstart\nstart`).stdout;
+    requireOff(attempt);
+    assert.match(attempt, /state=Reserved\(Basil\) lock=Ready charged=1 starts=0/);
+    assert.match(attempt, /rejected start: Storage\(/);
+    assert.match(attempt, /rejected start: StorageFaultLatched/);
+
+    if (failure === 'torn') {
+      const damaged = readFileSync(journal, 'utf8');
+      assert.ok(damaged.endsWith('SG1 1 0 0\nSG1 1 1 '));
+      const refused = launch(journal, 'safe\nack\nstart', 1);
+      requireOff(refused.stdout);
+      assert.match(refused.stderr, /boot: Storage\(/);
+      assert.equal(readFileSync(journal, 'utf8'), damaged);
+      continue;
+    }
+
+    const starts = failure === 'after' ? 1 : 0;
+    assert.equal(journalTail(journal), `SG1 1 ${starts} 0`);
+    const recovered = launch(journal, 'ack\nstart').stdout;
+    firstBoot(recovered, 1, starts);
+    requireOff(recovered);
+    assert.match(recovered, /rejected ack: Policy\(AcknowledgementUnavailable\)/);
+    assert.equal(journalTail(journal), `SG1 1 ${starts} 1`);
+
+    const acknowledged = launch(journal, 'safe\nack\nstart').stdout;
+    firstBoot(acknowledged, 1, starts);
+    requireOff(acknowledged);
+    assert.match(acknowledged, /rejected start: Policy\(NoReservation\)/);
+    assert.equal(journalTail(journal), `SG1 1 ${starts} 0`);
+  }
+
   const torn = init('torn-write');
   requireOff(launch(torn, 'safe\nack\nfail torn\nreserve basil\nstart').stdout);
   const afterTorn = launch(torn, 'safe\nack\nstart', 1);

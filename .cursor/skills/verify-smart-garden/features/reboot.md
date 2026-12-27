@@ -15,3 +15,5 @@ Rode `node tools/verify.mjs`. A rotina inicia processos separados, injeta falhas
 ## Gotchas
 
 `safe` representa uma leitura nova que confirmou os sensores. O exemplo usa arquivos do PC e não comanda GPIO. O TLC verifica o núcleo lógico separado; os testes do simulador verificam a camada de persistência.
+
+Ao falhar a gravação de uma partida já reservada, a saída simulada fica desligada. No próximo processo, uma falha antes da escrita conserva o débito sem incrementar `starts`; uma falha após sincronizar conserva também a partida contabilizada. Um registro truncado é recusado no boot. Nos registros válidos, o boot restaura o bloqueio e exige nova reserva mesmo após `safe` e `ack`.
